@@ -4,14 +4,14 @@ This just replaces the standard button when you drop in the library, nothing fan
 ```
 <Button Content="Default"/>
 ```
-To use Attached Properties, you should set Style
+To use brushes, you should set Style
 ```
-<ComboBox Style="{StaticResource ComboBoxExtend}"/>
+<Button Content="ButtonPrimary" Style="{StaticResource ButtonPrimary}"/>
 ```
-if you want to use watermark or you want to show a message that user must select combobox, you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
+if you want to use image inside button you should use **IconElement** Attached Property, For more information about **IconElement**, see [here](IconElement-Attach)
 
 ```
-<ComboBox controls:InfoElement.Placeholder="Please Select Content}" controls:InfoElement.Title="Groups" Style="{StaticResource ComboBoxExtend}" controls:InfoElement.Necessary="True"/>
+<Button controls:IconElement.Geometry="{StaticResource DeleteGeometry}"/>
 ```
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ComboBox.jpg)
+![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/Button.png)
