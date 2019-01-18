@@ -1,7 +1,6 @@
 You do not need to do anything else, just put the controls on the page, the styles will be applied automatically
 
-## Controls included
-### Style
+### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Brush">Brush</a></td>
