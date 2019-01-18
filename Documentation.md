@@ -170,7 +170,7 @@ Currently not all controls are documented. The list of controls with documentati
 </tr>
 </table>
 
-## [Attached Propertys](https://github.com/ghost1372/HandyControl/wiki/Attached-Propertys)
+## [Attached Properties](https://github.com/ghost1372/HandyControl/wiki/Attached-Properties)
 HandyControl Support Attached Property for Some Controls
 <table>
 <tr>
