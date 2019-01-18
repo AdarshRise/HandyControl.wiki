@@ -30,9 +30,9 @@ using HandyControl.Controls
 ```
 Then
 ```
-IconSwitchElement.SetGeometrySelected(button, Geometry);
+IconSwitchElement.SetGeometrySelected(control, Geometry);
 ```
 also you can get property value
 ```
-var geo = IconSwitchElement.GetGeometrySelected(button);
+var geo = IconSwitchElement.GetGeometrySelected(control);
 ```
