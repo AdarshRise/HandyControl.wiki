@@ -9,19 +9,19 @@ EdgeElement Contains
 </tr>
 <tr>
 <td>LeftContent</td>
-<td>Gets or sets </td>
+<td>Gets or sets the left content control</td>
 </tr>
 <tr>
 <td>TopContent</td>
-<td>Gets or sets </td>
+<td>Gets or sets the top content control</td>
 </tr>
 <tr>
 <td>RightContent</td>
-<td>Gets or sets </td>
+<td>Gets or sets the right content control</td>
 </tr>
 <tr>
 <td>BottomContent</td>
-<td>Gets or sets </td>
+<td>Gets or sets the bottom content control</td>
 </tr>
 <tr>
 <td>ShowEdgeContent</td>
