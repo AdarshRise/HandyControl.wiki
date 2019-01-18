@@ -2,6 +2,7 @@
   + [Quick Start](Quick-Start)
 * [Documentation](Documentation)
   + [Attached Properties](Attached-Properties)
+  <details>
   + [Styles](Styles)
     + [Border](Style-Border)
     + [Brush](Style-Brush)
@@ -30,6 +31,7 @@
     + [ToggleButton](Style-ToggleButton)
     + [ToolBar](Style-ToolBar)
     + [TreeView](Style-TreeView)
+    </details>
   + [Controls](Controls)
     + [AnimationPath](Control-AnimationPath)
     + [CalendarWithClock](Control-CalendarWithClock)
