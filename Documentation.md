@@ -4,7 +4,7 @@ Currently not all controls are documented. The list of controls with documentati
 ### Style
 <table>
 <tr>
-<td><a href="../../wiki/Brush">Brush</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Brush">Brush</a></td>
 <td><a href="../../wiki/Button">Button</a></td>
 <td><a href="../../wiki/ToggleButton">ToggleButton</a></td>
 <td><a href="../../wiki/RadioButton">RadioButton</a></td>
