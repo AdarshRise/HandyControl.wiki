@@ -20,7 +20,7 @@ xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
 ```
 Now
 ```
-<Button controls:IconSwitchElement.GeometrySelected="{StaticResources Home}"/>
+<ToggleButton controls:IconSwitchElement.GeometrySelected="{StaticResources Home}"/>
 ```
 
 ## Usage in Code-Behind
