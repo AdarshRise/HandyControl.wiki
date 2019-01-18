@@ -2,7 +2,6 @@
   + [Quick Start](Quick-Start)
 * [Documentation](Documentation)
   + [Attached Properties](Attached-Properties)
-  <details>
   + [Styles](Styles)
     + [Border](Style-Border)
     + [Brush](Style-Brush)
