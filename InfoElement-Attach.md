@@ -9,7 +9,7 @@ InfoElement Contains
 </tr>
 <tr>
 <td>Placeholder</td>
-<td>Gets or sets </td>
+<td>Gets or sets a value indicating whether the Placeholder is displayed when the Placeholder is not selected nor have the focus.</td>
 </tr>
 <tr>
 <td>Necessary</td>
