@@ -38,9 +38,9 @@ using HandyControl.Controls
 ```
 Then
 ```
-IconElement.Geometry(button, Geometry);
-IconElement.Height(button, 50);
-IconElement.Width(button, 60);
+IconElement.SetGeometry(button, Geometry);
+IconElement.SetHeight(button, 50);
+IconElement.SetWidth(button, 60);
 ```
 also you can get property value
 ```
