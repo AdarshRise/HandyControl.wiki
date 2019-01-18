@@ -28,6 +28,7 @@
     + [ToolBar](Style-ToolBar)
     + [Border](Style-Border)
     + [MessageBox](Style-MessageBox)
+    + [Themes](Themes-Usage-Instructions)
   + [Controls](Controls)
     + [NumericUpDown](Control-NumericUpDown)
     + [TextBox](Control-TextBox)
