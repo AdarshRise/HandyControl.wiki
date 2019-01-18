@@ -4,44 +4,44 @@ Currently not all controls are documented. The list of controls with documentati
 ### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Brush">Brush</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Button">Button</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ToggleButton">ToggleButton</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-RadioButton">RadioButton</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Brush-Style">Brush</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Button-Style">Button</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ToggleButton-Style">ToggleButton</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/RadioButton-Style">RadioButton</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-CheckBox">CheckBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ScrollViewer">ScrollViewer</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Slider">Slider</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-TextBlock">TextBlock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CheckBox-Style">CheckBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ScrollViewer-Style">ScrollViewer</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Slider-Style">Slider</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBlock-Style">TextBlock</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-TextBox">TextBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ComboBox">ComboBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-PasswordBox">PasswordBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Expander">Expander</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Style">TextBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ComboBox-Style">ComboBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBox-Style">PasswordBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Expander-Style">Expander</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ProgressBar">ProgressBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Calendar">Calendar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-DatePicker">DatePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-TabControl">TabControl</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressBar-Style">ProgressBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Calendar-Style">Calendar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DatePicker-Style">DatePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabStyle">TabControl</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-DataGrid">DataGrid</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-TreeView">TreeView</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ListBox">ListBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ListView">ListView</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DataGrid-Style">DataGrid</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TreeView-Style">TreeView</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ListBox-Style">ListBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ListView-Style">ListView</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-GroupBox">GroupBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Menu">Menu</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-RichTextBox">RichTextBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-ToolBar">ToolBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/GroupBox-Style">GroupBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Menu-Style">Menu</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/RichTextBox-Style">RichTextBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ToolBar-Style">ToolBar</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Border">Border</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-MessageBox">MessageBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Border-Style">Border</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/MessageBox-Style">MessageBox</a></td>
 <td></td>
 <td></td>
 </tr>
@@ -85,57 +85,57 @@ Currently not all controls are documented. The list of controls with documentati
 ### [Controls](https://github.com/ghost1372/HandyControl/wiki/Controls)
 <table>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-NumericUpDown">NumericUpDown</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-TextBox">TextBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-ComboBox">ComboBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-PasswordBox">PasswordBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/NumericUpDown-Control">NumericUpDown</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Control">TextBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ComboBox-Control">ComboBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBox-Control">PasswordBox</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-DatePicker">DatePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Clock">Clock</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-TimePicker">TimePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CalendarWithClock">CalendarWithClock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DatePicker-Control">DatePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Clock-Control">Clock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TimePicker-Control">TimePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CalendarWithClock-Control">CalendarWithClock</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-DateTimePicker">DateTimePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-FlipClock">FlipClock</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Rate">Rate</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Shield">Shield</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DateTimePicker-Control">DateTimePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/FlipClock-Control">FlipClock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Rate-Control">Rate</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Shield-Control">Shield</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-SearchBar">SearchBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Tag">Tag</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-GifImage">GifImage</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-OutlineText">OutlineText</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/SearchBar-Control">SearchBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Tag-Control">Tag</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/GifImage-Control">GifImage</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/OutlineText-Control">OutlineText</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CirclePanel">CirclePanel</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-WaterfallPanel">WaterfallPanel</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CoverView">CoverView</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CoverFlow">CoverFlow</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CirclePanel-Control">CirclePanel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CoverView-Control">CoverView</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CoverFlow-Control">CoverFlow</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CircleProgressBar">CircleProgressBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-StepBar">StepBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Growl">Growl</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Loading">Loading</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CircleProgressBar-Control">CircleProgressBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/StepBar-Control">StepBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Growl-Control">Growl</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Loading-Control">Loading</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-ImageBrowser">ImageBrowser</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-ColorPicker">ColorPicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Carousel">Carousel</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-CompareSlider">CompareSlider</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ImageBrowser-Control">ImageBrowser</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ColorPicker-Control">ColorPicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Carousel-Control">Carousel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CompareSlider-Control">CompareSlider</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-PreviewSlider">PreviewSlider</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-TimeBar">TimeBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Pagination">Pagination</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-AnimationPath">AnimationPath</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PreviewSlider-Control">PreviewSlider</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TimeBar-Control">TimeBar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Pagination-Control">Pagination</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/AnimationPath-Control">AnimationPath</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-TabControl">TabControl</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-ScrollViewer">ScrollViewer</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-Window">Window</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControl-Control">TabControl</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ScrollViewer-Control">ScrollViewer</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
 <td></td>
 </tr>
 <tr>
@@ -174,27 +174,27 @@ Currently not all controls are documented. The list of controls with documentati
 HandyControl Support Attached Property for Some Controls
 <table>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-BackgroundSwitchElement">BackgroundSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-BorderElement">BorderElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-DataGridAttach">DataGridAttach</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-EdgeElement">EdgeElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/BackgroundSwitchElement-Attach">BackgroundSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/BorderElement-Attach">BorderElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DataGridAttach-Attach">DataGridAttach</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/EdgeElement-Attach">EdgeElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-IconElement">IconElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-IconSwitchElement">IconSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-InfoElement">InfoElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-LinkElement">LinkElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/IconElement-Attach">IconElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/IconSwitchElement-Attach">IconSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/InfoElement-Attach">InfoElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/LinkElement-Attach">LinkElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-PanelElement">PanelElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-PasswordBoxMonitor">PasswordBoxMonitor</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-StatusSwitchElement">StatusSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-TipElement">TipElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PanelElement-Attach">PanelElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBoxMonitor-Attach">PasswordBoxMonitor</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/StatusSwitchElement-Attach">StatusSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TipElement-Attach">TipElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-TitleElement">TitleElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-VisualElement">VisualElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-WindowAttach">WindowAttach</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TitleElement-Attach">TitleElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/VisualElement-Attach">VisualElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/WindowAttach-Attach">WindowAttach</a></td>
 <td></td>
 </tr>
 <tr>
