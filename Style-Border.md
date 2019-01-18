@@ -1,7 +1,7 @@
 ## Usage
 ```
 <Border Style="{StaticResource BorderRegionStyle}">
-               <TextBlock Text="ContentDemo"/>
+               <TextBlock Text="this is the content"/>
 </Border>
 ```
 also you can use ```BorderHorizontallySplitter``` and ```BorderVerticallySplitter``` Style
