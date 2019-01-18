@@ -1,4 +1,6 @@
 * [Home](Home)
   + [Quick Start](Quick-Start)
 * [Documentation](Documentation)
-  + [Button](Button)
+  + [Styles](Styles)
+    + [Button](Button)
+  + [Controls](Controls)
