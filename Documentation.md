@@ -1,7 +1,7 @@
 Currently not all controls are documented. The list of controls with documentation are listed below:
 
 ## Controls included
-### Style
+### Styles
 <table>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Brush">Brush</a></td>
