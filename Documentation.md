@@ -1,7 +1,7 @@
 Currently not all controls are documented. The list of controls with documentation are listed below:
 
 ## Controls included
-### Styles
+### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Style-Brush">Brush</a></td>
@@ -82,7 +82,7 @@ Currently not all controls are documented. The list of controls with documentati
 </tr>
 </table>
 
-### Controls
+### [Controls](https://github.com/ghost1372/HandyControl/wiki/Controls)
 <table>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Control-NumericUpDown">NumericUpDown</a></td>
@@ -170,7 +170,7 @@ Currently not all controls are documented. The list of controls with documentati
 </tr>
 </table>
 
-## Attached Propertys
+## [Attached Propertys](https://github.com/ghost1372/HandyControl/wiki/Attached-Propertys)
 HandyControl Support Attached Property for Some Controls
 <table>
 <tr>
