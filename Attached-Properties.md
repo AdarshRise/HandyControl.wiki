@@ -4,27 +4,27 @@ You can use some of the features by Attached Properties Here you can see how to 
 HandyControl Support Attached Property for Some Controls
 <table>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-BackgroundSwitchElement">BackgroundSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-BorderElement">BorderElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-DataGridAttach">DataGridAttach</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-EdgeElement">EdgeElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/BackgroundSwitchElement-Attach">BackgroundSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/BorderElement-Attach">BorderElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DataGridAttach-Attach">DataGridAttach</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/EdgeElement-Attach">EdgeElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-IconElement">IconElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-IconSwitchElement">IconSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-InfoElement">InfoElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-LinkElement">LinkElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/IconElement-Attach">IconElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/IconSwitchElement-Attach">IconSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/InfoElement-Attach">InfoElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/LinkElement-Attach">LinkElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-PanelElement">PanelElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-PasswordBoxMonitor">PasswordBoxMonitor</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-StatusSwitchElement">StatusSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-TipElement">TipElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PanelElement-Attach">PanelElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBoxMonitor-Attach">PasswordBoxMonitor</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/StatusSwitchElement-Attach">StatusSwitchElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TipElement-Attach">TipElement</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-TitleElement">TitleElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-VisualElement">VisualElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Attach-WindowAttach">WindowAttach</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TitleElement-Attach">TitleElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/VisualElement-Attach">VisualElement</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/WindowAttach-Attach">WindowAttach</a></td>
 <td></td>
 </tr>
 <tr>
