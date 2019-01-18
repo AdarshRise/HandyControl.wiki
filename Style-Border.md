@@ -5,4 +5,4 @@
 </Border>
 ```
 also you can use ```BorderHorizontallySplitter``` and ```BorderVerticallySplitter``` Style
-![Border](../blob/master/Resources/Border.png)
+![Border](../master/Resources/Border.png)
