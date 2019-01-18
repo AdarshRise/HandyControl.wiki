@@ -2,7 +2,7 @@ This just replaces the standard ComboBox when you drop in the library, nothing f
 
 ## Usage
 ```
-<ComboBox Content="Default"/>
+<ComboBox/>
 ```
 To use Attached Properties, you should set Style
 ```
