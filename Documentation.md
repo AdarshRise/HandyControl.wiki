@@ -34,7 +34,7 @@ Currently not all controls are documented. The list of controls with documentati
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Slider-Style">Slider</a></td>
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControlStyle">TabControl</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControl-Style">TabControl</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBlock-Style">TextBlock</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Style">TextBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ToggleButton-Style">ToggleButton</a></td>
