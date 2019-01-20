@@ -24,7 +24,7 @@ You do not need to do anything else, just put the controls on the page, the styl
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressBar-Style">ProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Calendar-Style">Calendar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/DatePicker-Style">DatePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabStyle">TabControl</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControl-Style">TabControl</a></td>
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/DataGrid-Style">DataGrid</a></td>
