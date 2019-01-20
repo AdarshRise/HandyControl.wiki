@@ -1,0 +1,48 @@
+Windows Themes
+* WindowBlur
+* WindowWin10
+
+To use the WindowBlur theme, you need to change Window to **BlurWindow** and set Style to **WindowBlur** in your main window
+```
+<controls:BlurWindow 
+  Style={StaticResources WindowBlur}
+...
+```
+Create a function in your App.cs file like this:
+```
+using HandyControl.Data;
+public static SystemVersionInfo GetSystemVersionInfo()
+        {
+            var managementClass = new ManagementClass("Win32_OperatingSystem");
+            var instances = managementClass.GetInstances();
+            foreach (var instance in instances)
+            {
+                if (instance["Version"] is string version)
+                {
+                    var nums = version.Split('.').Select(int.Parse).ToList();
+                    var info = new SystemVersionInfo(nums[0], nums[1], nums[2]);
+                    return info;
+                }
+            }
+            return default(SystemVersionInfo);
+        }
+```
+now in your app.cs file and OnStartup func add this line:
+```
+BlurWindow.SystemVersionInfo = GetSystemVersionInfo();
+```
+your app.cs must look like this:
+
+```
+ protected override void OnStartup(StartupEventArgs e)
+        {
+            base.OnStartup(e);
+
+            BlurWindow.SystemVersionInfo = GetSystemVersionInfo();
+        }
+```
+then in your window make sure your Controls background is **Transparent**
+
+```Background="Transparent"```
+
+# Light Mode
