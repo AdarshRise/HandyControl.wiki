@@ -16,4 +16,6 @@ if you want to use watermark or you want to show a message that user must select
 ### ComboBox includes the following styles
 * * **ComboBoxExtend**
 
+***
+
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ComboBox.jpg)
