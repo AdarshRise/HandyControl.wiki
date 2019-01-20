@@ -78,8 +78,9 @@ Currently not all controls are documented. The list of controls with documentati
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions">Windows 10 Blur Theme</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions">Light Theme</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions">Dark Theme</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions#Light-Mode">Light Theme</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions#Dark-Mode">Dark Theme</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions#Violet-Mode">Violet Theme</a></td>
 </tr>
 </table>
 
