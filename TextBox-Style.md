@@ -19,4 +19,4 @@ if you want to use Placeholder and other features you should use **InfoElement**
 
 ***
 
-![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TextBox.png)
+![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TextBox.jpg)
