@@ -45,4 +45,49 @@ then in your window make sure your Controls background is **Transparent**
 
 ```Background="Transparent"```
 
-# Light Mode
+# Dark & Light & Violet Mode
+there is 3 accent color that you can use in your application. for start you must create a function in your app.cs
+
+```
+internal void UpdateSkin(SkinType skin)
+        {
+            var skins0 = Resources.MergedDictionaries[0];
+            skins0.MergedDictionaries.Clear();
+            skins0.MergedDictionaries.Add(ResourceHelper.GetSkin(skin));
+            skins0.MergedDictionaries.Add(ResourceHelper.GetSkin(typeof(App).Assembly, "Resources/Themes", skin));
+
+            var skins1 = Resources.MergedDictionaries[1];
+            skins1.MergedDictionaries.Clear();
+            skins1.MergedDictionaries.Add(new ResourceDictionary
+            {
+                Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml")
+            });
+            skins1.MergedDictionaries.Add(new ResourceDictionary
+            {
+                Source = new Uri("pack://application:,,,/XXXXXXX;component/Resources/Themes/Theme.xaml")
+            });
+        }
+```
+### **Note: replace XXXXXXX with your application **Name****
+
+create a enum like this:
+```
+public enum SkinType
+    {
+        Default,
+        Dark,
+        Violet
+    }
+```
+now you can change your accent color from every where Do that in this way:
+
+### Light Mode
+```((App)Application.Current).UpdateSkin(SkinType.Default);```
+
+### Dark Mode
+```((App)Application.Current).UpdateSkin(SkinType.Dark);```
+
+### Violet
+```((App)Application.Current).UpdateSkin(SkinType.Violet);```
+
+![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
