@@ -4,4 +4,7 @@ This just replaces the standard checkbox when you drop in the library, nothing f
 ```
 <CheckBox Content="CheckBox" IsChecked="True"/>
 ```
+
+***
+
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/CheckBox.png)
