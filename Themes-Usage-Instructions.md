@@ -87,7 +87,7 @@ now you can change your accent color from every where Do that in this way:
 ### Dark Mode
 ```((App)Application.Current).UpdateSkin(SkinType.Dark);```
 
-### Violet
+### Violet Mode
 ```((App)Application.Current).UpdateSkin(SkinType.Violet);```
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
