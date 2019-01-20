@@ -36,4 +36,6 @@ you can use brush in ```Background``` or any other property that use brush
 ```
 To automatically change the brushes by changing the application's theme You should use ```DynamicResource``` in ```Background``` otherwise you can use ```StaticResources```
 
+***
+
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Brush.png)
