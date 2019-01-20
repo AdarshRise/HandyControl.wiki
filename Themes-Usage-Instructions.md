@@ -45,6 +45,12 @@ then in your window make sure your Controls background is **Transparent**
 
 ```Background="Transparent"```
 
+***
+
+![](https://github.com/ghost1372/HandyControl/blob/master/Resources/BlurWindow.png)
+
+***
+
 # Dark & Light & Violet Mode
 there is 3 accent color that you can use in your application. for start you must create a function in your app.cs
 
@@ -89,5 +95,7 @@ now you can change your accent color from every where Do that in this way:
 
 ### Violet Mode
 ```((App)Application.Current).UpdateSkin(SkinType.Violet);```
+
+***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
