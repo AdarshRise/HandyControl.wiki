@@ -17,4 +17,6 @@ you can use **InfoElement** Attached Property, For more information about **Info
 ### DatePicker includes the following styles
 * * **DatePickerExtend**
 
+***
+
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/DataPicker.jpg)
