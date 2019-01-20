@@ -19,4 +19,6 @@ you can use **TitleElement** Attached Property, For more information about **Tit
 * * **GroupBoxOriginal**
 * * **GroupBoxTab**
 
+***
+
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/GroupBox.png)
