@@ -24,4 +24,6 @@ Then add this Attached Property
 <DataGrid controls:DataGridAttach.ShowRowNumber="True"/>
 ```
 
+***
+
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/DataGrid.png)
