@@ -11,23 +11,22 @@ then in your xaml
 ```
 
 # Properties
-## Minimum / Maximum
+### Minimum / Maximum
 By specifying a value for Minimum or Maximum you can set the range for legal values.
 ```
 <controls:NumericUpDown Minimum="10" Maximum="100"/>
 ```
-## ShowClearButton
+### ShowClearButton
 By activating it you can empty the content
 ```
 <controls:NumericUpDown ShowClearButton="True"/>
 ```
-## DecimalPlaces
+### DecimalPlaces
 You can specify the number of decimal places
 ```
 <controls:NumericUpDown DecimalPlaces="3"/>
 ```
-
-## Attached Properties
+### Attached Properties
 To use Attached Properties, you should set Style
 ```
 <controls:NumericUpDown Style="{StaticResource NumericUpDownPlus}"/>
@@ -37,7 +36,7 @@ if you want to use Placeholder and other features you should use **InfoElement**
 <controls:NumericUpDown controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" Style="{StaticResource NumericUpDownPlus}" controls:InfoElement.Necessary="True"/>
 ```
 
-### NumericUpDown includes the following styles
+## NumericUpDown includes the following styles
 * * **NumericUpDownPlus**
 * * **NumericUpDownExtend**
 ***
