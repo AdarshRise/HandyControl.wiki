@@ -37,6 +37,9 @@ if you want to use Placeholder and other features you should use **InfoElement**
 <controls:NumericUpDown controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" Style="{StaticResource NumericUpDownPlus}" controls:InfoElement.Necessary="True"/>
 ```
 
+### NumericUpDown includes the following styles
+* * **NumericUpDownPlus**
+* * **NumericUpDownExtend**
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/NumericUpDown.png)
