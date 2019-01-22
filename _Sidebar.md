@@ -69,6 +69,7 @@
     + [Pagination](Pagination-Control)
     + [PasswordBox](PasswordBox-Control)
     + [PreviewSlider](PreviewSlider-Control)
+    + [ProgressButton](ProgressButton-Control)
     + [Rate](Rate-Control)
     + [ScrollViewer](ScrollViewer-Control)
     + [SearchBar](SearchBar-Control)
