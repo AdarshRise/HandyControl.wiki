@@ -9,11 +9,11 @@ PasswordBoxMonitor Contains
 </tr>
 <tr>
 <td>PasswordLength</td>
-<td>Gets or sets </td>
+<td>Gets or sets Lenght of Characters</td>
 </tr>
 <tr>
 <td>IsMonitoring</td>
-<td>Gets or sets </td>
+<td>Gets or sets IsMonitoring</td>
 </tr>
 </table>
 
