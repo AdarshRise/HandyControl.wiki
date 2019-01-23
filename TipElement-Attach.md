@@ -9,11 +9,11 @@ TipElement Contains
 </tr>
 <tr>
 <td>Visibility</td>
-<td>Gets or sets </td>
+<td>Gets or sets Visibility of Tip</td>
 </tr>
 <tr>
 <td>Placement</td>
-<td>Gets or sets </td>
+<td>Gets or sets Tip Alignment</td>
 </tr>
 </table>
 
