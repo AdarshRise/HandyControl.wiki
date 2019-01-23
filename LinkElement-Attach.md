@@ -9,7 +9,7 @@ LinkElement Contains
 </tr>
 <tr>
 <td>Link</td>
-<td>Gets or sets </td>
+<td>Gets or sets Link Address</td>
 </tr>
 </table>
 
