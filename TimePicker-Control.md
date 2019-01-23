@@ -1,4 +1,4 @@
-There is just the one style in this library for TimePicker, however it does have a attached property for added a ‘clear’ button.
+There is just the two style in this library for TimePicker, however it does have a attached property for added a ‘clear’ button.
 
 # Usage
 First add HandyControl refrence
