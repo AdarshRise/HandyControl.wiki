@@ -25,7 +25,7 @@ EdgeElement Contains
 </tr>
 <tr>
 <td>ShowEdgeContent</td>
-<td>Gets or sets </td>
+<td>Gets or sets Visiblity of Edge Content</td>
 </tr>
 </table>
 
