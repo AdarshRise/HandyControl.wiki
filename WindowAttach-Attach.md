@@ -9,7 +9,7 @@ WindowAttach Contains
 </tr>
 <tr>
 <td>IsDragElement</td>
-<td>Gets or sets </td>
+<td>Gets or sets Objects Dragable</td>
 </tr>
 </table>
 
