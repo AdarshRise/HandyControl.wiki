@@ -9,7 +9,7 @@ PasswordBoxMonitor Contains
 </tr>
 <tr>
 <td>PasswordLength</td>
-<td>Gets or sets Lenght of Characters</td>
+<td>Gets or sets Length of Characters</td>
 </tr>
 <tr>
 <td>IsMonitoring</td>
