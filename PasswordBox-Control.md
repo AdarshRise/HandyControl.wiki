@@ -1,4 +1,4 @@
-There is just the one style in this library for PasswordBox, however it does have a attached property for added a ‘clear’ button.
+PasswordBox is a control used for easily entering and handling passwords. It is essential to use this control whenever a user is prompted to enter a password.
 
 # Usage
 First add HandyControl refrence
