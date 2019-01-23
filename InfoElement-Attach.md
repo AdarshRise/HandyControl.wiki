@@ -9,19 +9,19 @@ InfoElement Contains
 </tr>
 <tr>
 <td>Placeholder</td>
-<td>Gets or sets a value indicating whether the Placeholder is displayed when the Placeholder is not selected nor have the focus.</td>
+<td>Gets or sets text that appears in the textbox before the user has focused or entered any text.</td>
 </tr>
 <tr>
 <td>Necessary</td>
-<td>Gets or sets </td>
+<td>Gets or sets Displays an error message that reminds you to enter the entry</td>
 </tr>
 <tr>
 <td>Symbol</td>
-<td>Gets or sets </td>
+<td>Gets or sets The sign that will be displayed for mandatory input filling</td>
 </tr>
 <tr>
 <td>ContentHeight</td>
-<td>Gets or sets </td>
+<td>Gets or sets height of the box</td>
 </tr>
 </table>
 
