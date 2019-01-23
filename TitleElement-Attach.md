@@ -9,27 +9,27 @@ TitleElement Contains
 </tr>
 <tr>
 <td>Title</td>
-<td>Gets or sets </td>
+<td>Gets or sets Controls Title</td>
 </tr>
 <tr>
 <td>Background</td>
-<td>Gets or sets </td>
+<td>Gets or sets Title Background color</td>
 </tr>
 <tr>
 <td>Foreground</td>
-<td>Gets or sets </td>
+<td>Gets or sets Title Foreground color</td>
 </tr>
 <tr>
 <td>BorderBrush</td>
-<td>Gets or sets </td>
+<td>Gets or sets Title BorderBrush</td>
 </tr>
 <tr>
 <td>TitleAlignment</td>
-<td>Gets or sets </td>
+<td>Gets or sets Title Alignment</td>
 </tr>
 <tr>
 <td>TitleWidth</td>
-<td>Gets or sets </td>
+<td>Gets or sets Title Width</td>
 </tr>
 </table>
 
