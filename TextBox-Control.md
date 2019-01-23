@@ -1,5 +1,4 @@
-There is just the one style in this library for TextBox, however it does have some attached property for added a ‘clear’ button or Text Type.
-
+TextBox control represents a TextBox that allows you to define a placeholder to be displayed when the content is empty and the control is not focused. This is useful when you want to display additional information when having an empty text input control.
 # Usage
 First add HandyControl refrence
 ```
