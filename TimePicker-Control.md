@@ -1,4 +1,4 @@
-There is just the two style in this library for TimePicker, however it does have a attached property for added a ‘clear’ button.
+TimePicker is a convenient way to get rid of boring time parsing and data validation. TimePicker is easy and simple, but yet essential way to improve end-user experience.
 
 # Usage
 First add HandyControl refrence
