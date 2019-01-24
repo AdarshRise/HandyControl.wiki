@@ -44,4 +44,7 @@ You can change the brush color of the image
 ```
 <controls:Rate Foreground="{DynamicResource SuccessBrush}"/>
 ```
+
+***
+
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Rate.png)
