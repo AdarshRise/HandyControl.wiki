@@ -51,5 +51,8 @@ if you want to use Placeholder and other features you should use **InfoElement**
 ## SearchBar includes the following styles
 * * **SearchBarPlus**
 * * **SearchBarExtend**
+
+## SearchBar Includes the following Events
+* * **SearchStarted**
 ***
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/SearchBar.png)
