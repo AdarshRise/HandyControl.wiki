@@ -60,10 +60,10 @@ Now, to get the controls, first write the namespace to appear in the control lis
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TimeBar-Control">TimeBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TimePicker-Control">TimePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Transfer-Control">Transfer</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TransitioningContentControl-Control">TransitioningContentControl</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</td>
-</tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
 </tr>
 </table>
