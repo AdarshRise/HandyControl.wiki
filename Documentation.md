@@ -42,31 +42,6 @@ Currently not all controls are documented. The list of controls with documentati
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ToolBar-Style">ToolBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TreeView-Style">TreeView</a></td>
-
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
 <td></td>
 <td></td>
 </tr>
@@ -142,33 +117,6 @@ Currently not all controls are documented. The list of controls with documentati
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </table>
 
@@ -197,36 +145,5 @@ HandyControl Support Attached Property for Some Controls
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TitleElement-Attach">TitleElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/VisualElement-Attach">VisualElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WindowAttach-Attach">WindowAttach</a></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
-</tr>
-<tr>
-<td></td>
-<td></td>
-<td></td>
-<td></td>
 </tr>
 </table>
