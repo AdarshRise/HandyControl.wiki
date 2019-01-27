@@ -2,7 +2,9 @@ Follow these steps to use the HandyControl in your application.
 
 ### Install HandyControl from Nuget
 [Install-Package HandyControl](https://www.nuget.org/packages/HandyControl)
-
+```
+Install-Package HandyControl
+```
 ### Add code in App.xaml as follows
 ```XML
 <Application.Resources>
