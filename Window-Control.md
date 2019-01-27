@@ -107,4 +107,4 @@ ShowTitle= "True"
 ### 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/LightTheme.png)
+![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DarkTheme.png)
