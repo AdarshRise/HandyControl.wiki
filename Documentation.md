@@ -141,7 +141,7 @@ Currently not all controls are documented. The list of controls with documentati
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressButton-Control">ProgressButton</td>
 </tr>
 <tr>
-<td></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TransitioningContentControl-Control">TransitioningContentControl</a></td>
 <td></td>
 <td></td>
 <td></td>
