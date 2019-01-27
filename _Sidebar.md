@@ -80,5 +80,6 @@
     + [TextBox](TextBox-Control)
     + [TimeBar](TimeBar-Control)
     + [TimePicker](TimePicker-Control)
+    + [TransitioningContentControl](TransitioningContentControl-Control)
     + [WaterfallPanel](WaterfallPanel-Control)
     + [Window](Window-Control)
