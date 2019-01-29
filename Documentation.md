@@ -1,4 +1,4 @@
-Currently not all controls are documented. The list of controls with documentation are listed below:
+The list of controls with documentation are listed below:
 
 ## Controls included
 ### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
