@@ -34,6 +34,12 @@ Specifies the length and width of the item
             </controls:CoverViewItem>
 </controls:CoverView>
 ```
+### ItemContentHeightFixed
+Specifies the length of the opened item
+```
+<controls:CoverView ItemContentHeightFixed="500"/>
+```
+
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CoverView.gif)
