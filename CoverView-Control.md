@@ -34,10 +34,16 @@ Specifies the length and width of the item
             </controls:CoverViewItem>
 </controls:CoverView>
 ```
+### ItemContentHeight
+Specifies the length of the opened item
+```
+<controls:CoverView ItemContentHeight="500"/>
+```
+
 ### ItemContentHeightFixed
 Specifies the length of the opened item
 ```
-<controls:CoverView ItemContentHeightFixed="500"/>
+<controls:CoverView ItemContentHeightFixed="False"/>
 ```
 
 ***
