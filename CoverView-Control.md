@@ -46,6 +46,22 @@ Specifies the length of the opened item
 <controls:CoverView ItemContentHeightFixed="False"/>
 ```
 
+## ItemSource
+if you want to bind your data to ItemsSource you can do it like this
+```
+ <controls:CoverView ItemWidth="160" ItemHeight="160" ItemsSource="{Binding DataList}">
+            <controls:CoverView.ItemHeaderTemplate>
+                <DataTemplate>
+                    <Image Source="{Binding ImgPath}"/>
+                </DataTemplate>
+            </controls:CoverView.ItemHeaderTemplate>
+            <controls:CoverView.ItemTemplate>
+                <DataTemplate>
+                     <TextBlock Text="Content" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White"/>
+                </DataTemplate>
+            </controls:CoverView.ItemTemplate>
+        </controls:CoverView>
+```
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CoverView.gif)
