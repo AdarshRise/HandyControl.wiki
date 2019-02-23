@@ -63,6 +63,7 @@
     + [DateTimePicker](DateTimePicker-Control)
     + [FlipClock](FlipClock-Control)
     + [GifImage](GifImage-Control)
+    + [GoToTop](GoToTop-Control)
     + [Growl](Growl-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
