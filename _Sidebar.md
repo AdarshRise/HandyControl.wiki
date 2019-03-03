@@ -64,6 +64,7 @@
     + [FlipClock](FlipClock-Control)
     + [GifImage](GifImage-Control)
     + [GoToTop](GoToTop-Control)
+    + [Gravatar](Gravatar-Control)
     + [Growl](Growl-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
