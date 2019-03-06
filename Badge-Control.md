@@ -1,0 +1,47 @@
+Badge Control Renders a badge overlay on a control.
+
+
+# Usage
+First add HandyControl refrence
+```
+xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+```
+then in your xaml
+```
+<controls:Badge Value="100">
+ <Button Content="Comment"/>
+</controls:Badge>
+```
+
+# Properties
+### BadgeMargin
+you can set badge margin in control
+```
+<controls:Badge Value="100" BadgeMargin="0,-14,-20,0">
+  <Button Content="Comment"/>
+</controls:Badge>
+```
+### IsDot
+you can use dot instead of value
+```
+<controls:Badge IsDot="True">
+  <Button Content="Comment"/>
+</controls:Badge>
+```
+
+### Style
+To use Brushes, you should set Style
+```
+ <controls:Badge Value="10" Style="{StaticResource BadgeDanger}">
+    <TextBox Width="100"/>
+ </controls:Badge>
+```
+## Badge includes the following styles
+* * **BadgeSuccess**
+* * **BadgeInfo**
+* * **BadgeWarning**
+* * **BadgeDanger**
+* * **BadgePrimary**
+***
+
+![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Badge.png)
