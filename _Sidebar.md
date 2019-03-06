@@ -48,6 +48,7 @@
     + [TreeView](TreeView-Style)
   + [Controls](Controls)
     + [AnimationPath](AnimationPath-Control)
+    + [Badge](Badge-Control)
     + [CalendarWithClock](CalendarWithClock-Control)
     + [Carousel](Carousel-Control)
     + [ChatBubble](ChatBubble-Control)
