@@ -71,6 +71,7 @@ Now, to get the controls, first write the namespace to appear in the control lis
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/WaveProgressBar-Control">WaveProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
 </tr>
 </table>
