@@ -88,4 +88,5 @@
     + [Transfer](Transfer-Control)
     + [TransitioningContentControl](TransitioningContentControl-Control)
     + [WaterfallPanel](WaterfallPanel-Control)
+    + [WaveProgressBar](WaveProgressBar-Control)
     + [Window](Window-Control)
