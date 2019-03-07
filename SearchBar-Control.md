@@ -8,6 +8,11 @@ then in your xaml
 <controls:SearchBar/>
 ```
 # Properties
+### IsRealTime
+By Using it you can search when you type in realtime, without need to click on search button or hit enter.
+```
+<controls:SearchBar IsRealTime="True"/>
+```
 ### ShowClearButton
 By Using it you can empty the content.
 ```
