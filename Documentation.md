@@ -83,45 +83,46 @@ The list of controls with documentation are listed below:
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/CoverView-Control">CoverView</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/DatePicker-Control">DatePicker</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/DateTimePicker-Control">DateTimePicker</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/FlipClock-Control">FlipClock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Dialog-Control">Dialog</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/FlipClock-Control">FlipClock</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/GifImage-Control">GifImage</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/GoToTop-Control">GoToTop</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Gravatar-Control">Gravatar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Growl-Control">Growl</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Growl-Control">Growl</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ImageBrowser-Control">ImageBrowser</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Loading-Control">Loading</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/NumericUpDown-Control">NumericUpDown</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/OutlineText-Control">OutlineText</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/OutlineText-Control">OutlineText</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Pagination-Control">Pagination</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBox-Control">PasswordBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PreviewSlider-Control">PreviewSlider</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressButton-Control">ProgressButton</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressButton-Control">ProgressButton</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Rate-Control">Rate</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ScrollViewer-Control">ScrollViewer</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/SearchBar-Control">SearchBar</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/Shield-Control">Shield</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Shield-Control">Shield</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/StepBar-Control">StepBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControl-Control">TabControl</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Tag-Control">Tag</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Control">TextBox</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Control">TextBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TimeBar-Control">TimeBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TimePicker-Control">TimePicker</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Transfer-Control">Transfer</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TransitioningContentControl-Control">TransitioningContentControl</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TransitioningContentControl-Control">TransitioningContentControl</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaveProgressBar-Control">WaveProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
