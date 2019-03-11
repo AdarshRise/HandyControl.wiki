@@ -62,6 +62,7 @@
     + [CoverView](CoverView-Control)
     + [DatePicker](DatePicker-Control)
     + [DateTimePicker](DateTimePicker-Control)
+    + [Dialog](Dialog-Control)
     + [FlipClock](FlipClock-Control)
     + [GifImage](GifImage-Control)
     + [GoToTop](GoToTop-Control)
