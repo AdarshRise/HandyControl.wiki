@@ -60,4 +60,4 @@ if you want to use Placeholder and other features you should use **InfoElement**
 ## SearchBar Includes the following Events
 * * **SearchStarted**
 ***
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/SearchBar.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/SearchBar.png)
