@@ -24,4 +24,4 @@ You can use Attached Properties, if you want to use Placeholder and other featur
 ```
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/ComboBox.png)
+![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ComboBox.jpg)
