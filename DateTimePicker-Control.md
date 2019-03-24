@@ -32,4 +32,4 @@ for use Attached Properties, you should set Style
 ```
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/DateTimePicker.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/DateTimePicker.png)
