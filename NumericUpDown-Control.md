@@ -41,4 +41,4 @@ if you want to use Placeholder and other features you should use **InfoElement**
 * * **NumericUpDownExtend**
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/NumericUpDown.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/NumericUpDown.png)
