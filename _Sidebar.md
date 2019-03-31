@@ -70,6 +70,7 @@
     + [Growl](Growl-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
+    + [NotifyIcon](NotifyIcon-Control)
     + [NumericUpDown](NumericUpDown-Control)
     + [OutlineText](OutlineText-Control)
     + [Pagination](Pagination-Control)
