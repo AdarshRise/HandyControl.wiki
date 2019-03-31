@@ -17,4 +17,4 @@ if you want to show value, you should use **PreviewContent** like this
 ```
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/PreviewSlider.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/PreviewSlider.png)
