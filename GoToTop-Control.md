@@ -34,4 +34,4 @@ Auto hide Button when focus lost
 ```
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/GoToTop.png)
+![](https://github.com/ghost1372/HandyControl/blob/master/Resources/GoToTop.gif)
