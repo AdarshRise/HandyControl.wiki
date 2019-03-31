@@ -20,3 +20,6 @@ By using this property, you can use it horizontally or vertically.
  
 </controls:ScrollViewer>
 ```
+
+***
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/ScrollViewer.png)
