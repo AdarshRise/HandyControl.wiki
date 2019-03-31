@@ -16,4 +16,4 @@ To use brushes, you should set Style
 * * **LabelSuccess**
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Label.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/Label.png)
