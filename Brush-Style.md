@@ -38,4 +38,4 @@ To automatically change the brushes by changing the application's theme You shou
 
 ***
 
-![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Brush.png)
+![](https://github.com/handyorg/HandyControl/blob/master/Resources/Brush.png)
