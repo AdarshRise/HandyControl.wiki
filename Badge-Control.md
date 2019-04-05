@@ -22,7 +22,7 @@ you can set badge margin in control
 </controls:Badge>
 ```
 ### Status
-you can set Status as **Dot** or **Processing**
+you can set Status as **Dot** or **Processing** or **Text**
 ```
 <controls:Badge Status="Dot">
   <Button Content="Comment"/>
