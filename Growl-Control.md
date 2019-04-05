@@ -30,32 +30,6 @@ Use the message tag: SuccessMsg, and call Growl the relevant interface to displa
 ```
 Growl.Success("Updated！", "SuccessMsg");
 ```
-# Properties
-
-### WaitTime
-Waiting for automatic shutdown time
-
-### StaysOpen
-Keep open
-
-### IconKey
-Icon key name	
-
-### IconBrushKey
-Icon brush key name	
-
-### ShowCloseButton
-Whether to display the close button	
-
-### Token
-Message tag
-
-### ShowDateTime
-Displays the current date in the Notification
-```
-Growl.Error(new GrowlInfo { Message = "Not found!", ShowDateTime = false });
-```
-### CancelStr / ConfirmStr
 You can change the text of the confirmation and cancellation buttons
 ```
 Growl.Info(new GrowlInfo {
@@ -64,14 +38,6 @@ Growl.Info(new GrowlInfo {
                         ConfirmStr = "lets do this"
                     });
 ```
-## Growl includes the following styles
-* * **Info**
-* * **Error**
-* * **Warning**
-* * **Success**
-
-***
-
 # Handle Confirm or Cancel Event
 Use **ActionBeforeClose** property to handle Confirm or Cancel event 
 ```
@@ -87,6 +53,56 @@ Growl.Info(new GrowlInfo {
                         }
                     });
 ```
+# Properties
+|Member Name|Type|Description|Default|
+|--- |--- |--- |--- |
+|Message|string|Notification content|-|
+|ShowDateTime|bool| Whether to display notification time|true|
+|WaitTime|int|Wait for automatic shutdown time|6|
+|CancelStr|string|Cancel String|Lang.Cancel|
+|ConfirmStr|string|Confirm String|Lang.Confirm|
+|ActionBeforeClose|Func<bool, bool>|Delegate before closing|-|
+|StaysOpen|bool|Keep open|false|
+|IsCustom|bool|Customize behavior|false|
+|Type|InfoType|Message Type|InfoType.Success|
+|IconKey|string|icon key name|-|
+|IconBrushKey|string|icon brush key name|-|
+|ShowCloseButton|bool| Whether to display the close button|true|
+|Token|string|Message tag|-|
+
+# Attribute
+|name|Description|
+|--- |--- |
+|Token|Used to set message tags|
+|GrowlParent|Used to set up a message container|
+
+# Method
+|name|Description|
+|--- |--- |
+|Success(string)|Display a success notification|
+|Success(string, string)|Display a success notification with the specified message tag|
+|Success(GrowlInfo)|Use a full message initialization model to display a success notification|
+|Info(string)|Display a message notification|
+|Info(string, string)|Display a message notification with the specified message tag|
+|Info(GrowlInfo)|Display a message notification using the full message initialization model|
+|Warning(string)|Display a warning notification|
+|Warning(string, string)|Display a warning notification with the specified message tag|
+|Warning(GrowlInfo)|Display a warning notification using the full message initialization model|
+|Error(string)|Show an error notification|
+|Error(string, string)|Display an error notification with the specified message tag|
+|Error(GrowlInfo)|Use the full message initialization model to display an error notification|
+|Fatal(string)|Show a serious notification|
+|Fatal(string, string)|Display a critical notification with the specified message tag|
+|Fatal(GrowlInfo)|Use a full message initialization model to display a serious notification|
+|Ask(string, Func<bool, bool>)|Display a query|
+|Ask(string, Func<bool, bool>, string)|Display a query notification with the specified message tag|
+|Ask(GrowlInfo)|Use a full message initialization model to display a query notification|
+|Register(string, Panel)|Register a message tag for the specified container|
+|Unregister(string, Panel)|Unregister the message tag for the specified container|
+|Unregister(Panel)|Unregister if the container is registered with a message tag|
+|Clear( )|Clear the message in the currently used message container|
+|Clear(string)|Empty the message in the message container with the specified message tag|
+
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Growl.gif)
