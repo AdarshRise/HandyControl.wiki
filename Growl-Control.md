@@ -1,21 +1,35 @@
-Growl is the notification UI control.
+Growl control can be used when you want to arrange notification information from top to bottom in the right area of the window.
 
 # Usage
 First add HandyControl refrence
 ```
 xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
 ```
-then in your xaml
+then in your xaml Add a StackPanel container to the right side of the specified window
 ```
 <controls:ScrollViewer VerticalScrollBarVisibility="Hidden" HorizontalAlignment="Right" IsEnableInertia="True" IsPenetrating="True">
  <StackPanel controls:Growl.GrowlParent="True" VerticalAlignment="Top" Margin="0,10,10,10"/>
 </controls:ScrollViewer>
 ```
-Now we have to create notifications
+Call Growl the relevant interface to display the specified message
 ```
 Growl.Warning(new GrowlInfo { Message = "Check Update"});
 ```
-
+or
+```
+Growl.Success("Updated！");
+```
+## Display information notifications in any container
+give the StackPanel container a message tag: SuccessMsg
+```
+< ScrollViewer  VerticalScrollBarVisibility = "Hidden"  HorizontalAlignment = "Right" > 
+< StackPanel controls:Growl.Token = "SuccessMsg" VerticalAlignment = "Top" Margin = "0,10,10,10" />
+ </ ScrollViewer >
+```
+Use the message tag: SuccessMsg, and call Growl the relevant interface to display the specified message
+```
+Growl.Success("Updated！", "SuccessMsg");
+```
 # Properties
 ### ShowDateTime
 Displays the current date in the Notification
