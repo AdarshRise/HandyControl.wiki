@@ -31,6 +31,25 @@ Use the message tag: SuccessMsg, and call Growl the relevant interface to displa
 Growl.Success("Updated！", "SuccessMsg");
 ```
 # Properties
+
+### WaitTime
+Waiting for automatic shutdown time
+
+### StaysOpen
+Keep open
+
+### IconKey
+Icon key name	
+
+### IconBrushKey
+Icon brush key name	
+
+### ShowCloseButton
+Whether to display the close button	
+
+### Token
+Message tag
+
 ### ShowDateTime
 Displays the current date in the Notification
 ```
