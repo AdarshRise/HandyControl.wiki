@@ -21,10 +21,10 @@ you can set badge margin in control
   <Button Content="Comment"/>
 </controls:Badge>
 ```
-### IsDot
-you can use dot instead of value
+### Status
+you can set Status as **Dot** or **Processing**
 ```
-<controls:Badge IsDot="True">
+<controls:Badge Status="Dot">
   <Button Content="Comment"/>
 </controls:Badge>
 ```
