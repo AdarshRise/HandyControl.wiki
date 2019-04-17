@@ -11,6 +11,10 @@ then in your xaml
 ```
 
 # Properties
+### ShowEyeButton
+By activating it you can see the content.
+<controls:PasswordBox ShowEyeButton="True"/>
+
 ### ShowClearButton
 By activating it you can empty the content.
 ```
