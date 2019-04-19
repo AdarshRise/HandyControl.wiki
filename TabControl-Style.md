@@ -11,6 +11,17 @@ This just replaces the standard TabControl when you drop in the library, nothing
                     </TabItem>
 </TabControl>
 ```
+
+# Properties
+### TabStripPlacement
+you can set tab placement in
+* **Right**
+* **Left**
+* **Bottom**
+* **Top**
+```
+<TabControl TabStripPlacement="Right">
+```
 There is 3 style for TabControl just follow this:
 ```
  <TabControl Style="{StaticResource TabControlInLine}">
