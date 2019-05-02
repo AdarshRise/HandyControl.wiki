@@ -12,6 +12,12 @@ then in your xaml
  <Button Content="Comment"/>
 </controls:Badge>
 ```
+if you wan to show numbers you must to use **Value** but if you want to show Text you must to use **Text** **propertie**
+```
+<controls:Badge Text="New">
+ <Button Content="Comment"/>
+</controls:Badge>
+```
 
 # Properties
 ### BadgeMargin
