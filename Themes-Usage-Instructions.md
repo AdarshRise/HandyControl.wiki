@@ -60,31 +60,9 @@ internal void UpdateSkin(SkinType skin)
             var skins0 = Resources.MergedDictionaries[0];
             skins0.MergedDictionaries.Clear();
             skins0.MergedDictionaries.Add(ResourceHelper.GetSkin(skin));
-            skins0.MergedDictionaries.Add(ResourceHelper.GetSkin(typeof(App).Assembly, "Resources/Themes", skin));
-
-            var skins1 = Resources.MergedDictionaries[1];
-            skins1.MergedDictionaries.Clear();
-            skins1.MergedDictionaries.Add(new ResourceDictionary
-            {
-                Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml")
-            });
-            skins1.MergedDictionaries.Add(new ResourceDictionary
-            {
-                Source = new Uri("pack://application:,,,/XXXXXXX;component/Resources/Themes/Theme.xaml")
-            });
         }
 ```
-### **Note: replace XXXXXXX with your application **Name****
 
-create a enum like this:
-```
-public enum SkinType
-    {
-        Default,
-        Dark,
-        Violet
-    }
-```
 now you can change your accent color from every where Do that in this way:
 
 ### Light Mode
