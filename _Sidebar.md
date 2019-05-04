@@ -81,6 +81,7 @@
     + [ScrollViewer](ScrollViewer-Control)
     + [SearchBar](SearchBar-Control)
     + [Shield](Shield-Control)
+    + [SideMenu](SideMenu-Control)
     + [StepBar](StepBar-Control)
     + [TabControl](TabControl-Control)
     + [Tag](Tag-Control)
