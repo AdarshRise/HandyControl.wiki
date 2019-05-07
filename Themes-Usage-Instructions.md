@@ -29,7 +29,7 @@ public static SystemVersionInfo GetSystemVersionInfo()
 ```
 now in your app.cs file and OnStartup func add this line:
 ```
-BlurWindow.SystemVersionInfo = GetSystemVersionInfo();
+ConfigHelper.Instance.SetSystemVersionInfo(GetSystemVersionInfo());
 ```
 your app.cs must look like this:
 
@@ -38,7 +38,7 @@ your app.cs must look like this:
         {
             base.OnStartup(e);
 
-            BlurWindow.SystemVersionInfo = GetSystemVersionInfo();
+ConfigHelper.Instance.SetSystemVersionInfo(GetSystemVersionInfo());
         }
 ```
 then in your window make sure your Controls background is **Transparent**
