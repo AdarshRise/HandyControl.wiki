@@ -67,6 +67,7 @@
     + [GifImage](GifImage-Control)
     + [GoToTop](GoToTop-Control)
     + [Gravatar](Gravatar-Control)
+    + [Grid](Grid-Control)
     + [Growl](Growl-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
