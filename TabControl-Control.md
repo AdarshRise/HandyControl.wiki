@@ -40,6 +40,11 @@ With this property, you can enable or disable animation when Displaying tab cont
 ```
 <controls:TabControl IsEnableAnimation="False"/>
 ```
+### IsScrollable
+With this property, you can enable or disable scrollable tabs 
+```
+<controls:TabControl IsScrollable="True"/>
+```
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TabControl.gif)
