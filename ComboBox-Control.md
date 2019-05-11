@@ -11,6 +11,12 @@ then in your xaml
 ```
 
 # Properties
+
+###  AutoComplete
+```
+<controls:ComboBox AutoComplete="True"/>
+```
+
 ### ShowClearButton
 By activating it you can empty the content.
 ```
