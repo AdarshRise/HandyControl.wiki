@@ -9,7 +9,15 @@ then in your xaml
 ```
 <controls:TimePicker/>
 ```
-
+## ListClock
+you can use another design for clock like list
+```
+<controls:TimePicker Style="{StaticResource TimePickerPlus}">
+    <controls:TimePicker.Clock>
+        <controls:ListClock/>
+    </controls:TimePicker.Clock>
+</controls:TimePicker>
+```
 # Properties
 ### ShowClearButton
 By activating it you can empty the content.
