@@ -12,7 +12,7 @@ StatusSwitchElement Contains
 <td>Gets or sets </td>
 </tr>
 <tr>
-<td>HiddenElement</td>
+<td>HideUncheckedElement</td>
 <td>Gets or sets </td>
 </tr>
 </table>
@@ -24,7 +24,7 @@ xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
 ```
 Now
 ```
- <ToggleButton IsChecked="True" Style="{StaticResource ToggleButtonCustom}" controls:StatusSwitchElement.HiddenElement="True">
+ <ToggleButton IsChecked="True" Style="{StaticResource ToggleButtonCustom}" controls:StatusSwitchElement.HideUncheckedElement="True">
                             <controls:StatusSwitchElement.CheckedElement>
                                 <Border>
                                     <Ellipse Fill="{DynamicResource PrimaryBrush}" StrokeThickness="1" Stroke="{DynamicResource BorderBrush}"/>
@@ -43,9 +43,9 @@ using HandyControl.Controls
 ```
 Then
 ```
-StatusSwitchElement.SetHiddenElement(control, True);
+StatusSwitchElement.SetHideUncheckedElement(control, True);
 ```
 also you can get property value
 ```
-StatusSwitchElement.GetHiddenElement(control);
+StatusSwitchElement.GetHideUncheckedElement(control);
 ```
