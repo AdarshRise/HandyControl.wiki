@@ -45,6 +45,18 @@ With this property, you can enable or disable scrollable tabs
 ```
 <controls:TabControl IsScrollable="True"/>
 ```
+
+### ShowOverflowButton
+show tabs in a list
+```
+<controls:TabControl ShowOverflowButton="True"/>
+```
+
+### ShowScrollButton
+show or hide scroll button
+```
+<controls:TabControl ShowScrollButton="True"/>
+```
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TabControl.gif)
