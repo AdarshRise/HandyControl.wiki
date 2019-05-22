@@ -3,7 +3,7 @@ ProgressButton is animated progress bar activated by clicking button.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
