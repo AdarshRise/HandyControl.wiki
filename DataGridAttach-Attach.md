@@ -40,7 +40,7 @@ DataGridAttach Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
