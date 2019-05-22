@@ -3,7 +3,7 @@ CircleProgressBar Control displays a value in a certain range using a cicular se
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+ xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
