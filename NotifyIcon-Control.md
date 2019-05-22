@@ -3,20 +3,20 @@ This is an alternative implementation of a NotifyIcon (system tray icon) for the
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
   <controls:NotifyIcon Text="HandyControl" IsBlink="{Binding ContextMenuIsBlink}" Visibility="True">
                 <controls:NotifyIcon.ContextMenu>
                     <ContextMenu>
-                        <MenuItem Command="interactivity:ControlCommands.PushMainWindow2Top" Header="OpenPanel"/>
-                        <MenuItem Command="interactivity:ControlCommands.ShutdownApp" Header="Exit"/>
+                        <MenuItem Command="controls:ControlCommands.PushMainWindow2Top" Header="OpenPanel"/>
+                        <MenuItem Command="controls:ControlCommands.ShutdownApp" Header="Exit"/>
                     </ContextMenu>
                 </controls:NotifyIcon.ContextMenu>
                 <i:Interaction.Triggers>
                     <i:EventTrigger EventName="Click">
-                        <command:EventToCommand Command="interactivity:ControlCommands.PushMainWindow2Top"/>
+                        <command:EventToCommand Command="controls:ControlCommands.PushMainWindow2Top"/>
                     </i:EventTrigger>
                     <i:EventTrigger EventName="MouseDoubleClick">
                         <command:EventToCommand Command="{Binding MouseCmd}" CommandParameter="MouseDoubleClick"/>
@@ -32,15 +32,15 @@ or you can use like this
                         <StackPanel VerticalAlignment="Center" Margin="16">
                             <Path Width="100" Height="100" Fill="#f06632" Data="{StaticResource LogoGeometry}"/>
                             <StackPanel Margin="0,16,0,0" HorizontalAlignment="Center" Orientation="Horizontal">
-                                <Button Click="ButtonPush_OnClick"  Command="interactivity:ControlCommands.PushMainWindow2Top" MinWidth="100" Content="OpenPanel"/>
-                                <Button Command="interactivity:ControlCommands.ShutdownApp" Margin="16,0,0,0" MinWidth="100" Style="{StaticResource ButtonPrimary}" Content="Exit"/>
+                                <Button Click="ButtonPush_OnClick"  Command="controls:ControlCommands.PushMainWindow2Top" MinWidth="100" Content="OpenPanel"/>
+                                <Button Command="controls:ControlCommands.ShutdownApp" Margin="16,0,0,0" MinWidth="100" Style="{StaticResource ButtonPrimary}" Content="Exit"/>
                             </StackPanel>
                         </StackPanel>
                     </Border>
                 </controls:NotifyIcon.ContextContent>
                 <i:Interaction.Triggers>
                     <i:EventTrigger EventName="Click">
-                        <command:EventToCommand Command="interactivity:ControlCommands.PushMainWindow2Top"/>
+                        <command:EventToCommand Command="controls:ControlCommands.PushMainWindow2Top"/>
                     </i:EventTrigger>
                     <i:EventTrigger EventName="MouseDoubleClick">
                         <command:EventToCommand Command="{Binding MouseCmd}" CommandParameter="MouseDoubleClick"/>
@@ -48,7 +48,7 @@ or you can use like this
                 </i:Interaction.Triggers>
             </controls:NotifyIcon>
 ```
-you can use ```interactivity:ControlCommands``` for exit app or open it. or you can use event instead of it.
+you can use ```controls:ControlCommands``` for exit app or open it. or you can use event instead of it.
 ```
 private void ButtonPush_OnClick(object sender, RoutedEventArgs e) => NotifyIconContextContent.CloseContextControl();
 ```
