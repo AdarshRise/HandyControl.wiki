@@ -3,7 +3,7 @@ The NumericUpDown control is used to increase or decrease a numeric value.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
