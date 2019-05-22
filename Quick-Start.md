@@ -22,7 +22,7 @@ Install-Package HandyControl
 <controls:BlurWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                      xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+                      xmlns:controls="https://handyorg.github.io/handycontrol"
                       Title="MainWindow"
                       Style="{StaticResource WindowBlur}"
                       Height="600"
