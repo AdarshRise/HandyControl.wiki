@@ -2,7 +2,7 @@ TextBox control represents a TextBox that allows you to define a placeholder to 
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
