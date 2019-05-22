@@ -3,7 +3,7 @@ Shield is Concise, consistent, and legible badges.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
@@ -26,13 +26,8 @@ By Using it, The command executes by clicking on the shield
 you can use Attached Properties
 if you want to use Link, you should use **LinkElement** Attached Property, For more information about **LinkElement**, see [here](LinkElement-Attach)
 
-first add this refrence
 ```
-xmlns:interactivity="clr-namespace:HandyControl.Interactivity;assembly=HandyControl"
-```
-then
-```
-<controls:Shield Subject="chat" Status="on gitter" Color="#4eb899" Command="interactivity:ControlCommands.OpenLink" controls:LinkElement.Link="https://github.com"/>
+<controls:Shield Subject="chat" Status="on gitter" Color="#4eb899" Command="controls:ControlCommands.OpenLink" controls:LinkElement.Link="https://github.com"/>
 
 ```
 ***
