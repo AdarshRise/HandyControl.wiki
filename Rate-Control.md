@@ -2,7 +2,7 @@ Rate is a flexible UI component that allows users to intuitively rate by selecti
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="clr-namespace:HandyControl.Controls;assembly=HandyControl"
+xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
