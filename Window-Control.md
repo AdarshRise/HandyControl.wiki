@@ -9,6 +9,15 @@ To use the Window Control, you need to change Window to **BlurWindow** and set S
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/BlurWindow.png)
 
 ***
+
+# Shortcut
+you should use **GlobalShortcut.KeyBindings**
+```
+  <controls:GlobalShortcut.KeyBindings>
+        <KeyBinding Modifiers="Control+Alt" Key="E" Command="{Binding GlobalShortcutErrorCmd}"/>
+        <KeyBinding Modifiers="Control+Alt" Key="I" Command="{Binding Main.GlobalShortcutInfoCmd, Source={StaticResource Locator}}"/>
+    </controls:GlobalShortcut.KeyBindings>
+```
 # Menu
 If you want to use menus in the title bar, you should use **NonClientAreaContent** property
 ```
