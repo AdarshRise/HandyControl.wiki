@@ -7,7 +7,7 @@ xmlns:controls="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-  <controls:NotifyIcon Text="HandyControl" IsBlink="{Binding ContextMenuIsBlink}" Visibility="True">
+  <controls:NotifyIcon Text="HandyControl" IsBlink="{Binding ContextMenuIsBlink}" Visibility="Visible">
                 <controls:NotifyIcon.ContextMenu>
                     <ContextMenu>
                         <MenuItem Command="controls:ControlCommands.PushMainWindow2Top" Header="OpenPanel"/>
@@ -26,7 +26,7 @@ then in your xaml
 ```
 or you can use like this
 ```
-<controls:NotifyIcon x:Name="NotifyIconContextContent" Text="HandyControl" IsBlink="{Binding ContextContentIsBlink}" Visibility="True" Icon="/HandyControlDemo;component/Resources/Img/icon-white.ico">
+<controls:NotifyIcon x:Name="NotifyIconContextContent" Text="HandyControl" IsBlink="{Binding ContextContentIsBlink}" Visibility="Visible" Icon="/HandyControlDemo;component/Resources/Img/icon-white.ico">
                 <controls:NotifyIcon.ContextContent>
                     <Border CornerRadius="4" Margin="10" Background="White" Effect="{StaticResource EffectShadow2}">
                         <StackPanel VerticalAlignment="Center" Margin="16">
