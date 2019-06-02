@@ -11,13 +11,15 @@ To use Attached Properties, you should set Style
 you can use **TitleElement** Attached Property, For more information about **TitleElement**, see [here](TitleElement-Attach)
 
 ```
-<GroupBox Style="{StaticResource GroupBoxOriginal}" controls:TitleElement.TitleAlignment="Left"/>
+<GroupBox Style="{StaticResource GroupBoxOriginal}" hc:TitleElement.TitleAlignment="Left"/>
 
 ```
 
-### GroupBox includes the following styles
-* * **GroupBoxOriginal**
-* * **GroupBoxTab**
+| Available styles |
+| :--------------- |
+| GroupBoxOriginal   |
+| GroupBoxTab   |
+
 
 ***
 
