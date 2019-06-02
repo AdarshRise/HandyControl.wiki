@@ -4,7 +4,14 @@
                <TextBlock Text="this is the content"/>
 </Border>
 ```
-also you can use ```BorderHorizontallySplitter``` and ```BorderVerticallySplitter``` Style
+| **Available styles**           |
+| ------------------------------ |
+| BorderHorizontallySplitter |
+| BorderVerticallySplitter   |
+| BorderRegionStyle          |
+
+
+
 
 ***
 
