@@ -21,7 +21,7 @@ First Remove **DataGrid.RowHeaderTemplate**
 
 Then add this Attached Property
 ```
-<DataGrid controls:DataGridAttach.ShowRowNumber="True"/>
+<DataGrid hc:DataGridAttach.ShowRowNumber="True"/>
 ```
 
 ***
