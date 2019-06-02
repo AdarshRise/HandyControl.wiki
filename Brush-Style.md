@@ -1,33 +1,3 @@
-There are various brushes available in dark and light colors
-* **PrimaryBrush**
-* **DarkPrimaryBrush**
-* **DangerBrush**
-* **DarkDangerBrush**
-* **WarningBrush**
-* **DarkWarningBrush**
-* **InfoBrush**
-* **DarkInfoBrush**
-* **SuccessBrush**
-* **DarkSuccessBrush**
-* **AccentBrush**
-* **DarkAccentBrush**
-* **PrimaryTextBrush**
-* **SecondaryTextBrush**
-* **ThirdlyTextBrush**
-* **ReverseTextBrush**
-* **TextIconBrush**
-* **BorderBrush**
-* **SecondaryBorderBrush**
-* **BackgroundBrush**
-* **RegionBrush**
-* **SecondaryRegionBrush**
-* **ThirdlyRegionBrush**
-* **TitleBrush**
-* **DefaultBrush**
-* **DarkDefaultBrush**
-* **DarkMaskBrush**
-* **DarkOpacityBrush**
-
 ## Usage
 you can use brush in ```Background``` or any other property that use brush
 ```
@@ -36,6 +6,15 @@ you can use brush in ```Background``` or any other property that use brush
 ```
 To automatically change the brushes by changing the application's theme You should use ```DynamicResource``` in ```Background``` otherwise you can use ```StaticResources```
 
+| Available Brushes| |||
+| ------------------------------ | ------------------------------ | ------------------------------ | ------------------------------ |
+|PrimaryBrush| DarkWarningBrush | AccentBrush | ReverseTextBrush |
+|DarkPrimaryBrush| InfoBrush | DarkAccentBrush | TextIconBrush |
+|DangerBrush| DarkInfoBrush | PrimaryTextBrush | BorderBrush |
+|DarkDangerBrush| SuccessBrush | SecondaryTextBrush | SecondaryBorderBrush |
+|WarningBrush| DarkSuccessBrush | ThirdlyTextBrush | BackgroundBrush |
+|RegionBrush| SecondaryRegionBrush | ThirdlyRegionBrush | TitleBrush |
+|DefaultBrush| DarkDefaultBrush | DarkMaskBrush | DarkOpacityBrush |
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/Brush.png)
