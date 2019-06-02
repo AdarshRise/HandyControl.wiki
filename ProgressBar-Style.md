@@ -8,17 +8,14 @@ To use brushes, you should set Style
 ```
 <ProgressBar Value="20" Style="{StaticResource ProgressBarSuccess}"/>
 ```
-### ProgressBar includes the following styles
-* * **ProgressBarSuccess**
-* * **ProgressBarInfo**
-* * **ProgressBarWarning**
-* * **ProgressBarDanger**
-* * **ProgressBarPrimaryStripe**
-* * **ProgressBarSuccessStripe**
-* * **ProgressBarInfoStripe**
-* * **ProgressBarWarningStripe**
-* * **ProgressBarDangerStripe**
-* * **ProgressBarFlat**
+| Available styles         |                          |
+| ------------------------ | ------------------------ |
+| ProgressBarSuccess       | ProgressBarSuccessStripe |
+| ProgressBarInfo          | ProgressBarInfoStripe    |
+| ProgressBarWarning       | ProgressBarWarningStripe |
+| ProgressBarDanger        | ProgressBarDangerStripe  |
+| ProgressBarPrimaryStripe | ProgressBarFlat          |
+
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ProgressBar.gif)
