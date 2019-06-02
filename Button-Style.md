@@ -13,14 +13,16 @@ if you want to use image inside button you should use **IconElement** Attached P
 ```
 <Button controls:IconElement.Geometry="{StaticResource DeleteGeometry}"/>
 ```
-### Button includes the following styles
-* * **ButtonPrimary**
-* * **ButtonSuccess**
-* * **ButtonInfo**
-* * **ButtonWarning**
-* * **ButtonDanger**
-* * **ButtonIcon**
-* * **ButtonCustom**
+| Available styles |
+| ---------------- |
+| ButtonPrimary    |
+| ButtonSuccess    |
+| ButtonInfo       |
+| ButtonWarning    |
+| ButtonDanger     |
+| ButtonIcon       |
+| ButtonCustom     |
+
 
 ***
 
