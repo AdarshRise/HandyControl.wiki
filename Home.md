@@ -1,4 +1,23 @@
 ## Welcome to HandyControl
+HandyControl is a WPF control library that rewrites almost all native styles and includes more than 50 additional controls (increasingly).
+### Requirements
+* .Net >= 4.0
+* OS >= win7
+* IDE >= vs2017
+* C# >= 7.0
+
+### Source Structure
+
+| name          | use                                                          |
+| :------------ | :----------------------------------------------------------- |
+| Controls      | Background interaction logic with all controls               |
+| Data          | Basic data definitions required by the control library       |
+| Expression    | Extracted from Microsoft.Expression.Drawing                  |
+| Interactivity | Extracted from Microsoft.Expression.Interactions & System.Windows.Interactivity and made some modifications |
+| Properties    | Contains control library properties and language packs       |
+| Themes        | Contains all the xaml definitions of the control library     |
+| Tools         | Mainly contains help methods and extension methods required by the control library |
+
 
 ### Let's get started
 
