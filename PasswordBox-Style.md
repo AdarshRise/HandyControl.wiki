@@ -12,12 +12,15 @@ To use Attached Properties, you should set Style
 you can use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 
 ```
-<PasswordBox controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title Demo" controls:InfoElement.Necessary="True" Style="{StaticResource PasswordBoxExtend}"/>
+<PasswordBox hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title Demo" hc:InfoElement.Necessary="True" Style="{StaticResource PasswordBoxExtend}"/>
 
 ```
 
-### PasswordBox includes the following styles
-* * **PasswordBoxExtend**
+| Available styles |
+| :--------------- |
+|PasswordBoxExtend|
+
+
 
 ***
 
