@@ -8,24 +8,17 @@ To use brushes, you should set Style
 ```
 <TextBlock Style="{StaticResource TextBlockLargeBold}" Text="Content"/>
 ```
-### TextBlock includes the following styles
-* * **TextBlockLargeBold**
-* * **TextBlockLarge**
-* * **TextBlockTitleBold**
-* * **TextBlockTitle**
-* * **TextBlockSubTitleBold**
-* * **TextBlockSubTitle**
-* * **TextBlockDefaultBold**
-* * **TextBlockDefault**
-* * **TextBlockDefaultAccent**
-* * **TextBlockDefaultSecLight**
-* * **TextBlockDefaultThiLight**
-* * **TextBlockDefaultPrimary**
-* * **TextBlockDefaultDanger**
-* * **TextBlockDefaultWarning**
-* * **TextBlockDefaultInfo**
-* * **TextBlockDefaultSuccess**
-* * **TextBlockDefaultSecLight**
+| Available styles |  |  |
+| ---------------- | ---------------- | ---------------- |
+|TextBlockLargeBold|TextBlockLarge|TextBlockDefaultThiLight|
+|TextBlockTitleBold|TextBlockTitle|TextBlockDefaultPrimary|
+|TextBlockSubTitleBold|TextBlockDefaultBold|TextBlockDefaultDanger|
+|TextBlockSubTitle|TextBlockDefault|TextBlockDefaultWarning|
+|TextBlockDefaultAccent|TextBlockDefaultSecLight|TextBlockDefaultInfo|
+|TextBlockDefaultSuccess|TextBlockDefaultSecLight||
+
+
+
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TextBlock.jpg)
