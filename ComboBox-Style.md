@@ -13,8 +13,12 @@ if you want to use watermark or you want to show a message that user must select
 ```
 <ComboBox controls:InfoElement.Placeholder="Please Select Content}" controls:InfoElement.Title="Groups" Style="{StaticResource ComboBoxExtend}" controls:InfoElement.Necessary="True"/>
 ```
-### ComboBox includes the following styles
-* * **ComboBoxExtend**
+
+| Available styles |
+| :--------------- |
+| ComboBoxExtend   |
+
+
 
 ***
 
