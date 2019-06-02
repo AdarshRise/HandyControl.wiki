@@ -11,23 +11,20 @@ To use Attached Properties, you should set Style
 you can use **IconElement**, **StatusSwitchElement**, **IconSwitchElement** Attached Properties, For more information about **IconElement**, **StatusSwitchElement**, **IconSwitchElement**, see [here](IconElement-Attach), [here](StatusSwitchElement-Attach), [here](IconSwitchElement-Attach)
 
 ```
-<ToggleButton IsChecked="True" Content="Primary" controls:IconElement.Geometry="{StaticResource ClockGeometry}" Style="{StaticResource ToggleButtonPrimary}"/>
+<ToggleButton IsChecked="True" Content="Primary" hc:IconElement.Geometry="{StaticResource ClockGeometry}" Style="{StaticResource ToggleButtonPrimary}"/>
 ```
-### ToggleButton includes the following styles
-* * **ToggleButtonPrimary**
-* * **ToggleButtonSuccess**
-* * **ToggleButtonInfo**
-* * **ToggleButtonWarning**
-* * **ToggleButtonDanger**
-* * **ToggleButtonIcon**
-* * **ToggleButtonIconPrimary**
-* * **ToggleButtonIconSuccess**
-* * **ToggleButtonIconInfo**
-* * **ToggleButtonIconWarning**
-* * **ToggleButtonIconDanger**
-* * **ToggleButtonIconTransparent**
-* * **ToggleButtonCustom**
-* * **ToggleButtonSwitch**
+
+
+| Available styles        |                             |
+| ----------------------- | --------------------------- |
+| ToggleButtonSuccess     | ToggleButtonIconInfo        |
+| ToggleButtonInfo        | ToggleButtonIconWarning     |
+| ToggleButtonWarning     | ToggleButtonIconDanger      |
+| ToggleButtonDanger      | ToggleButtonIconTransparent |
+| ToggleButtonIcon        | ToggleButtonCustom          |
+| ToggleButtonIconPrimary | ToggleButtonSwitch          |
+| ToggleButtonIconSuccess | ToggleButtonPrimary         |
+
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/ToggleButton.png)
