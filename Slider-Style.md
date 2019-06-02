@@ -7,7 +7,7 @@ This just replaces the standard Slider when you drop in the library, nothing fan
 you can use **TipElement** Attached Property, For more information about **TipElement**, see [here](TipElement-Attach)
 
 ```
-<Slider controls:TipElement.Visibility="Visible" controls:TipElement.Placement="BottomRight" IsSnapToTickEnabled="True" Value="5" TickPlacement="Both" Orientation="Vertical"/>
+<Slider hc:TipElement.Visibility="Visible" hc:TipElement.Placement="BottomRight" IsSnapToTickEnabled="True" Value="5" TickPlacement="Both" Orientation="Vertical"/>
 ```
 ***
 
