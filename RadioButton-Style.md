@@ -13,9 +13,9 @@ if you want to use image inside RadioButton you should use **IconElement** Attac
 
 ```
  <UniformGrid Rows="2" Columns="2">
-                    <RadioButton Background="{DynamicResource SecondaryRegionBrush}" controls:IconElement.Geometry="{StaticResource CalendarGeometry}" Style="{StaticResource RadioButtonIcon}" Content="RadioButton"/>
+                    <RadioButton Background="{DynamicResource SecondaryRegionBrush}" hc:IconElement.Geometry="{StaticResource CalendarGeometry}" Style="{StaticResource RadioButtonIcon}" Content="RadioButton"/>
                     <RadioButton Background="{DynamicResource SecondaryRegionBrush}" Style="{StaticResource RadioButtonIcon}" Content="RadioButton2" IsChecked="True"/>
-                    <RadioButton BorderThickness="1" controls:IconElement.Geometry="{StaticResource CalendarGeometry}" Style="{StaticResource RadioButtonIcon}" Content="RadioButton3"/>
+                    <RadioButton BorderThickness="1" hc:IconElement.Geometry="{StaticResource CalendarGeometry}" Style="{StaticResource RadioButtonIcon}" Content="RadioButton3"/>
                     <RadioButton BorderThickness="1" Style="{StaticResource RadioButtonIcon}" Content="RadioButton4"/>
                 </UniformGrid>
 ```
@@ -48,9 +48,12 @@ this styles also have horizontal and vertical capabilities just set Orientation
             </controls:RadioGroup>
 ```
 
-### RadioButton includes the following styles
-* * **RadioButtonIcon**
-* * **RadioGroupSolid**
+| Available styles |
+| ---------------- |
+| RadioButtonIcon  |
+| RadioGroupSolid  |
+
 ***
+
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/RadioButton.png)
