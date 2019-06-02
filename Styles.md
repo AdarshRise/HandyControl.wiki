@@ -29,20 +29,20 @@ You do not need to do anything else, just put the controls on the page, the styl
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ProgressBar-Style">ProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RadioButton-Style">RadioButton</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Button-Style">RepeatButton</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RichTextBox-Style">RichTextBox</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/ScrollViewer-Style">ScrollViewer</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/ScrollViewer-Style">ScrollViewer</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Slider-Style">Slider</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TabControl-Style">TabControl</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBlock-Style">TextBlock</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Style">TextBox</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TextBox-Style">TextBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ToggleButton-Style">ToggleButton</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/ToolBar-Style">ToolBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TreeView-Style">TreeView</a></td>
-<td></td>
 </tr>
 <tr>
 <td></td>
@@ -51,6 +51,7 @@ You do not need to do anything else, just put the controls on the page, the styl
 <td></td>
 </tr>
 <tr>
+
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions">Windows 10 Blur Theme</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions#Light-Mode">Light Theme</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Themes-Usage-Instructions#Dark-Mode">Dark Theme</a></td>
