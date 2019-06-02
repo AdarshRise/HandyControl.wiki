@@ -19,10 +19,10 @@ Install-Package HandyControl
 
 ### Change Window to BlurWindow and set Style to WindowBlur in your main window
 ```XML
-<controls:BlurWindow x:Class="WpfApplication.MainWindow"
+<hc:BlurWindow x:Class="WpfApplication.MainWindow"
                       xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
                       xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
-                      xmlns:controls="https://handyorg.github.io/handycontrol"
+                      xmlns:hc="https://handyorg.github.io/handycontrol"
                       Title="MainWindow"
                       Style="{StaticResource WindowBlur}"
                       Height="600"
@@ -32,7 +32,7 @@ Install-Package HandyControl
     <!-- your content -->
 
   </Grid>
-</controls:BlurWindow>
+</hc:BlurWindow>
 ```
 
 ```csharp
