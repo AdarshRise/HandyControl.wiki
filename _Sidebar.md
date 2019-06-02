@@ -36,6 +36,7 @@
     + [PasswordBox](PasswordBox-Style)
     + [ProgressBar](ProgressBar-Style)
     + [RadioButton](RadioButton-Style)
+    + [RepeatButton](Button-Style)
     + [RichTextBox](RichTextBox-Style)
     + [ScrollViewer](ScrollViewer-Style)
     + [Slider](Slider-Style)
