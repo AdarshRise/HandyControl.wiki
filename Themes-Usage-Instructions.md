@@ -6,7 +6,7 @@
 
 To use the WindowBlur theme, you need to change Window to **BlurWindow** and set Style to **WindowBlur** in your main window
 ```
-<controls:BlurWindow 
+<hc:BlurWindow 
   Style={StaticResources WindowBlur}
 ...
 ```
