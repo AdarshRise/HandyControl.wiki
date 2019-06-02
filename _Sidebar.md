@@ -78,6 +78,7 @@
     + [PasswordBox](PasswordBox-Control)
     + [PreviewSlider](PreviewSlider-Control)
     + [ProgressButton](ProgressButton-Control)
+    + [RangeSlider](RangeSlider-Control)
     + [Rate](Rate-Control)
     + [ScrollViewer](ScrollViewer-Control)
     + [SearchBar](SearchBar-Control)
