@@ -11,7 +11,7 @@ To use brushes, you should set Style
 if you want to use image inside button you should use **IconElement** Attached Property, For more information about **IconElement**, see [here](IconElement-Attach)
 
 ```
-<Button controls:IconElement.Geometry="{StaticResource DeleteGeometry}"/>
+<Button hc:IconElement.Geometry="{StaticResource DeleteGeometry}"/>
 ```
 | Available styles |
 | ---------------- |
