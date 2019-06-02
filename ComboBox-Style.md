@@ -11,7 +11,7 @@ To use Attached Properties, you should set Style
 if you want to use watermark or you want to show a message that user must select combobox, you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 
 ```
-<ComboBox controls:InfoElement.Placeholder="Please Select Content}" controls:InfoElement.Title="Groups" Style="{StaticResource ComboBoxExtend}" controls:InfoElement.Necessary="True"/>
+<ComboBox hc:InfoElement.Placeholder="Please Select Content}" hc:InfoElement.Title="Groups" Style="{StaticResource ComboBoxExtend}" hc:InfoElement.Necessary="True"/>
 ```
 
 | Available styles |
