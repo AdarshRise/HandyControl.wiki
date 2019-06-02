@@ -1,6 +1,8 @@
-Windows Themes
-* WindowBlur
-* WindowWin10
+
+
+| Available Themes        |                             |
+| ----------------------- | --------------------------- |
+| WindowBlur     | WindowWin10        |
 
 To use the WindowBlur theme, you need to change Window to **BlurWindow** and set Style to **WindowBlur** in your main window
 ```
@@ -31,16 +33,6 @@ now in your app.cs file and OnStartup func add this line:
 ```
 ConfigHelper.Instance.SetSystemVersionInfo(GetSystemVersionInfo());
 ```
-your app.cs must look like this:
-
-```
- protected override void OnStartup(StartupEventArgs e)
-        {
-            base.OnStartup(e);
-
-ConfigHelper.Instance.SetSystemVersionInfo(GetSystemVersionInfo());
-        }
-```
 then in your window make sure your Controls background is **Transparent**
 
 ```Background="Transparent"```
@@ -57,9 +49,18 @@ there is 3 accent color that you can use in your application. for start you must
 ```
 internal void UpdateSkin(SkinType skin)
         {
-            var skins0 = Resources.MergedDictionaries[0];
+             ResourceDictionary skins0 = Resources.MergedDictionaries[0];
             skins0.MergedDictionaries.Clear();
             skins0.MergedDictionaries.Add(ResourceHelper.GetSkin(skin));
+
+            ResourceDictionary skins1 = Resources.MergedDictionaries[1];
+            skins1.MergedDictionaries.Clear();
+            skins1.MergedDictionaries.Add(new ResourceDictionary
+            {
+                Source = new Uri("pack://application:,,,/HandyControl;component/Themes/Theme.xaml")
+            });
+            
+            Current.MainWindow?.OnApplyTemplate();
         }
 ```
 
