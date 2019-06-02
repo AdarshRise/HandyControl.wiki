@@ -8,12 +8,15 @@ To use brushes, you should set Style
 ```
 <Label Style="{StaticResource LabelDanger}" Text="Content"/>
 ```
-### Label includes the following styles
-* * **LabelDanger**
-* * **LabelInfo**
-* * **LabelPrimary**
-* * **LabelWarning**
-* * **LabelSuccess**
+| Available styles |
+| :--------------- |
+| LabelDanger |
+| LabelInfo |
+| LabelPrimary |
+| LabelWarning |
+| LabelSuccess |
+
+
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/Label.png)
