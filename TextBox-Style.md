@@ -11,11 +11,13 @@ To use Attached Properties, you should set Style
 if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 
 ```
-<TextBox controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content}" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" controls:InfoElement.Necessary="True" Style="{StaticResource TextBoxExtend}"/>
+<TextBox hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content}" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" hc:InfoElement.Necessary="True" Style="{StaticResource TextBoxExtend}"/>
 
 ```
-### TextBox includes the following styles
-* * **TextBoxExtend**
+| Available styles |
+| ---------------- |
+|TextBoxExtend|
+
 
 ***
 
