@@ -11,11 +11,14 @@ To use Attached Properties, you should set Style
 you can use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 
 ```
-<DatePicker Style="{StaticResource DatePickerExtend}" controls:InfoElement.Title="Select Date"/>
-
+<DatePicker Style="{StaticResource DatePickerExtend}" hc:InfoElement.Title="Select Date"/>
 ```
-### DatePicker includes the following styles
-* * **DatePickerExtend**
+
+| Available styles |
+| :--------------- |
+| DatePickerExtend   |
+
+
 
 ***
 
