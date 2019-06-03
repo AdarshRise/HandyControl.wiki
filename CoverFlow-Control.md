@@ -9,7 +9,7 @@ then in your xaml
 ```
 now in your Code-behind
 ```
-CoverFlowMain.AddRange(new List<Uri>
+CoverFlowMain.AddRange(new []
             {
                 new Uri(@"pack://application:,,,/Resources/Img/Album/1.jpg"),
                 new Uri(@"pack://application:,,,/Resources/Img/Album/2.jpg"),
