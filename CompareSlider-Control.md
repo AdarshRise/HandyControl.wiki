@@ -9,31 +9,24 @@ In each of these content, we must specify the object.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:CompareSlider>
-                    <controls:CompareSlider.TargetContent>
+<hc:CompareSlider>
+                    <hc:CompareSlider.TargetContent>
                         <Button Content="HandyControl" Style="{StaticResource ButtonWarning}" Width="140"/>
-                    </controls:CompareSlider.TargetContent>
-                    <controls:CompareSlider.SourceContent>
+                    </hc:CompareSlider.TargetContent>
+                    <hc:CompareSlider.SourceContent>
                         <Button Content="Github" Style="{StaticResource ButtonSuccess}" Width="140"/>
-                    </controls:CompareSlider.SourceContent>
-                </controls:CompareSlider>
+                    </hc:CompareSlider.SourceContent>
+                </hc:CompareSlider>
 ```
-# Properties
-### Value
-Use this option to move the comparison location
-```
-<controls:CompareSlider Value="5"/>
-```
-### Orientation
-By using this property, you can use it horizontally or vertically.
+| **Available Properti**es | **Description**                            |
+| ------------------------ | ------------------------------------------ |
+| Value             | Use this option to move the comparison location                        |
+| Orientation          | By using this property, you can use it horizontally or vertically |
 
-```
-<controls:CompareSlider Orientation="Vertical"/>
-```
 ***
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CompareSlider-h.gif)
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CompareSlider-v.gif)
