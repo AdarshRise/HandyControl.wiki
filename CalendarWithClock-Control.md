@@ -1,11 +1,15 @@
 # Usage
 First add HandyControl refrence
 ```
- xmlns:controls="https://handyorg.github.io/handycontrol"
+ xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:CalendarWithClock/>
+<hc:CalendarWithClock/>
+```
+you can change calendar ui culture:
+```
+ConfigHelper.Instance.SetLang("en-us");
 ```
 ***
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CalendarWithClock.png)
