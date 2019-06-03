@@ -1,67 +1,52 @@
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:CoverView>
-            <controls:CoverViewItem>
-                <controls:CoverViewItem.Header>
+<hc:CoverView>
+            <hc:CoverViewItem>
+                <hc:CoverViewItem.Header>
                     <Image Source="/HandyControlDemo;component/Resources/Img/Album/1.jpg"/>
-                </controls:CoverViewItem.Header>
+                </hc:CoverViewItem.Header>
                <TextBlock Text="Content"/>
-            </controls:CoverViewItem>
+            </hc:CoverViewItem>
 
-<controls:CoverViewItem>
-                <controls:CoverViewItem.Header>
+<hc:CoverViewItem>
+                <hc:CoverViewItem.Header>
                     <Image Source="/HandyControlDemo;component/Resources/Img/Album/2.jpg"/>
-                </controls:CoverViewItem.Header>
+                </hc:CoverViewItem.Header>
                <TextBlock Text="Content"/>
-            </controls:CoverViewItem>
-</controls:CoverView>
-```
-# Properties
-### ItemWidth / ItemHeight
-Specifies the length and width of the item
-```
-<controls:CoverView  ItemWidth="160" ItemHeight="160">
-            <controls:CoverViewItem>
-                <controls:CoverViewItem.Header>
-                    <Image Source="/HandyControlDemo;component/Resources/Img/Album/1.jpg"/>
-                </controls:CoverViewItem.Header>
-               <TextBlock Text="Content"/>
-            </controls:CoverViewItem>
-</controls:CoverView>
-```
-### ItemContentHeight
-Specifies the length of the opened item
-```
-<controls:CoverView ItemContentHeight="500"/>
-```
-
-### ItemContentHeightFixed
-Specifies the length of the opened item
-```
-<controls:CoverView ItemContentHeightFixed="False"/>
+            </hc:CoverViewItem>
+</hc:CoverView>
 ```
 
 ## ItemSource
 if you want to bind your data to ItemsSource you can do it like this
 ```
- <controls:CoverView ItemWidth="160" ItemHeight="160" ItemsSource="{Binding DataList}">
-            <controls:CoverView.ItemHeaderTemplate>
+ <hc:CoverView ItemWidth="160" ItemHeight="160" ItemsSource="{Binding DataList}">
+            <hc:CoverView.ItemHeaderTemplate>
                 <DataTemplate>
                     <Image Source="{Binding ImgPath}"/>
                 </DataTemplate>
-            </controls:CoverView.ItemHeaderTemplate>
-            <controls:CoverView.ItemTemplate>
+            </hc:CoverView.ItemHeaderTemplate>
+            <hc:CoverView.ItemTemplate>
                 <DataTemplate>
                      <TextBlock Text="Content" VerticalAlignment="Center" HorizontalAlignment="Center" Foreground="White"/>
                 </DataTemplate>
-            </controls:CoverView.ItemTemplate>
-        </controls:CoverView>
+            </hc:CoverView.ItemTemplate>
+        </hc:CoverView>
 ```
+
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ItemWidth                | Specifies the width of the item                              |
+| ItemHeight               | Specifies the length of the item                             |
+| ItemContentHeight        | Specifies the length of the opened item                      |
+| ItemContentHeightFixed   | Specifies the length of the opened item                      |
+| ItemSource               | if you want to bind your data to ItemsSource you can do it like this |
+
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CoverView.gif)
