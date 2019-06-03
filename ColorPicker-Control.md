@@ -3,11 +3,11 @@ The ColorPicker is an editor that allows a user to pick a color from predefined 
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:ColorPicker/>
+<hc:ColorPicker/>
 ```
 also you can use it in Code-behind without using xaml
 ```
@@ -20,9 +20,12 @@ var picker = SingleOpenHelper.CreateControl<ColorPicker>();
             picker.Canceled += delegate { window.Close(); };
  window.Show(OpenButton, false);
 ```
-## ColorPicker Includes the following Events
-* * **SelectedColorChanged**
-* * **Canceled**
+| Available Events           |
+| ---------------------------- |
+| SelectedColorChanged |
+| Canceled    |
+
+
 
 ***
 
