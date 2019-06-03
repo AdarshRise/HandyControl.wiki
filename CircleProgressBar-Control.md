@@ -3,34 +3,28 @@ CircleProgressBar Control displays a value in a certain range using a cicular se
 # Usage
 First add HandyControl refrence
 ```
- xmlns:controls="https://handyorg.github.io/handycontrol"
+ xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
- <controls:CircleProgressBar Value="50"/>
+ <hc:CircleProgressBar Value="50"/>
 ```
 
-# Properties
-### ShowText
-Displays the current value
-```
-<controls:CircleProgressBar Value="50" ShowText="False"/>
-```
-### ArcThickness
-Specifies the thickness of the CirculeProgressBar
-```
-<controls:CircleProgressBar Value="50" ArcThickness="2"/>
-```
-### Style
-To use Brushes, you should set Style
-```
-<controls:CircleProgressBar Value="50" Style="{StaticResource ProgressBarSuccessCircle}"/>
-```
-## CircleProgressBar includes the following styles
-* * **ProgressBarSuccessCircle**
-* * **ProgressBarInfoCircle**
-* * **ProgressBarWarningCircle**
-* * **ProgressBarDangerCircle**
+| **Available Properti**es | **Description**                                   |
+| ------------------------ | ------------------------------------------------- |
+| Value                    | Set Progress                                      |
+| ShowText                 | Displays the current value                        |
+| ArcThickness             | Specifies the thickness of the CirculeProgressBar |
+| Style                    | To use Brushes, you should set Style              |
+
+| Available Styles           |
+| ---------------------------- |
+| ProgressBarSuccessCircle |
+| ProgressBarInfoCircle    |
+| ProgressBarWarningCircle |
+| ProgressBarDangerCircle  |
+
+
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/CircleProgressBar.png)
