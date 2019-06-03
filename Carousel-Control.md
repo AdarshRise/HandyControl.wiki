@@ -3,11 +3,11 @@ Carousel control allows you to display the Data in a proper way and navigate bet
 # Usage
 First add HandyControl refrence
 ```
- xmlns:controls="https://handyorg.github.io/handycontrol"
+ xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:Carousel>
+<hc:Carousel>
             <Image Source="/HandyControlDemo;component/Resources/Img/1.jpg"/>
             <Image Source="/HandyControlDemo;component/Resources/Img/2.jpg"/>
             <Grid Width="600">
@@ -16,13 +16,12 @@ then in your xaml
             </Grid>
             <Image Source="/HandyControlDemo;component/Resources/Img/4.jpg"/>
             <Image Source="/HandyControlDemo;component/Resources/Img/5.jpg"/>
-        </controls:Carousel>
+        </hc:Carousel>
 ```
-# Properties
-### AutoRun
-Enabling it will automatically change the pages
-```
- <controls:Carousel AutoRun="True"/>
-```
+| **Available Properti**es | **Description**                                 |
+| ------------------------ | ----------------------------------------------- |
+| AutoRun                  | Enabling it will automatically change the pages |
+| IsCenter                 | put image in center screen                      |
+
 ***
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Carousel.gif)
