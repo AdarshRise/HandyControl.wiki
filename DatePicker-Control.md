@@ -3,25 +3,26 @@ There is just the one style in this library for DatePicker , however it does hav
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:DatePicker/>
+<hc:DatePicker/>
 ```
-
-# Properties
-### ShowClearButton
-By activating it you can empty the content.
+you can change calendar ui culture:
 ```
-<controls:DatePicker ShowClearButton="True"/>
+ConfigHelper.Instance.SetLang("en-us");
 ```
 
 ### Attached Properties
 You can use Attached Properties, if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
-<controls:DatePicker controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" controls:InfoElement.Necessary="True"/>
+<hc:DatePicker hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" hc:InfoElement.Necessary="True"/>
 ```
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ShowClearButton                | By activating it you can empty the content.|
+
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/DataPicker.jpg)
