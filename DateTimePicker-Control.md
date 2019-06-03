@@ -31,6 +31,9 @@ for use Attached Properties, you should set Style<br>
 | DateTimePickerExtend |
 | DateTimePickerPlus    |
 
+| Available Events           |
+| ---------------------------- |
+| Confirmed |
 
 ***
 
