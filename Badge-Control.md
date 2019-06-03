@@ -4,50 +4,32 @@ Badge Control Renders a badge overlay on a control.
 # Usage
 First add HandyControl refrence
 ```
- xmlns:controls="https://handyorg.github.io/handycontrol"
+ xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:Badge Value="100">
+<hc:Badge Value="100">
  <Button Content="Comment"/>
-</controls:Badge>
+</hc:Badge>
 ```
-if you wan to show numbers you must to use **Value** but if you want to show Text you must to use **Text** **propertie**
-```
-<controls:Badge Text="New">
- <Button Content="Comment"/>
-</controls:Badge>
-```
+| **Available Properti**es | **Description**                                             |
+| ------------------------ | ----------------------------------------------------------- |
+| Value                    | Defines badge status in int value                           |
+| Text                     | Defines badge status in string value                        |
+| BadgeMargin              | Specifies the badge margin in control                       |
+| Status                   | you can set Status as **Dot** or **Processing** or **Text** |
+| Style                    | To use Brushes, you should set Style                        |
 
-# Properties
-### BadgeMargin
-you can set badge margin in control
-```
-<controls:Badge Value="100" BadgeMargin="0,-14,-20,0">
-  <Button Content="Comment"/>
-</controls:Badge>
-```
-### Status
-you can set Status as **Dot** or **Processing** or **Text**
-```
-<controls:Badge Status="Dot">
-  <Button Content="Comment"/>
-</controls:Badge>
-```
+| Available Styles |
+| ------------------ |
+| BadgeSuccess       |
+| BadgeInfo          |
+| BadgeWarning       |
+| BadgeDanger        |
+| BadgePrimary       |
 
-### Style
-To use Brushes, you should set Style
-```
- <controls:Badge Value="10" Style="{StaticResource BadgeDanger}">
-    <TextBox Width="100"/>
- </controls:Badge>
-```
-## Badge includes the following styles
-* * **BadgeSuccess**
-* * **BadgeInfo**
-* * **BadgeWarning**
-* * **BadgeDanger**
-* * **BadgePrimary**
+
+
 ***
 
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/Badge.png)
