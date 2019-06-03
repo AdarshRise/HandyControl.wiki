@@ -3,33 +3,35 @@ There is just the two style in this library for DateTimePicker, however it does 
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:DateTimePicker/>
+<hc:DateTimePicker/>
 ```
-
-# Properties
-### ShowClearButton
-By activating it you can empty the content.
+you can change calendar ui culture:
 ```
-<controls:DateTimePicker ShowClearButton="True"/>
+ConfigHelper.Instance.SetLang("en-us");
 ```
 
 ### Attached Properties
-for use Attached Properties, you should set Style
-```
-<controls:DateTimePicker Style="{StaticResource DateTimePickerExtend}"/>
-```
-### DateTimePicker includes the following styles
-* DateTimePickerExtend
-* DateTimePickerPlus
+for use Attached Properties, you should set Style<br>
 
  if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
-<controls:DateTimePicker controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" controls:InfoElement.Necessary="True"/>
+<hc:DateTimePicker hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" hc:InfoElement.Necessary="True"/>
 ```
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ShowClearButton                | By activating it you can empty the content|
+| Style | Set Style |
+
+| Available Styles           |
+| ---------------------------- |
+| DateTimePickerExtend |
+| DateTimePickerPlus    |
+
+
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/DateTimePicker.png)
