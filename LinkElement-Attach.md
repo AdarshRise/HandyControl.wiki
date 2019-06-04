@@ -16,24 +16,16 @@ LinkElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<controls:Shield controls:LinkElement.Link="https://github.com"/>
+<hc:Shield controls:LinkElement.Link="https://github.com"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 LinkElement.SetLink(control, "https://github.com");
 
-```
-also you can get property value
-```
 LinkElement.GetLink(control);
 ```
