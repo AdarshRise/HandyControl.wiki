@@ -24,6 +24,7 @@ if you want to use Placeholder and other features you should use **InfoElement**
 | Maximum | By specifying a value for Maximum you can set the range for legal values. |
 | ShowClearButton | By activating it you can empty the content |
 | DecimalPlaces | You can specify the number of decimal places |
+| Style | Set Style |
 
 | Available Styles           |
 | ---------------------------- |
