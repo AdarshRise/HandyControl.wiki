@@ -20,24 +20,16 @@ TipElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
- <Slider controls:TipElement.Visibility="Visible"/>
+ <Slider hc:TipElement.Visibility="Visible"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 TipElement.SetVisibility(control, System.Windows.Visibility.Collapsed);
 TipElement.SetPlacement(control, HandyControl.Data.TipPlacement.BottomRight);
-```
-also you can get property value
-```
 TipElement.GetVisibility(control);
 ```
