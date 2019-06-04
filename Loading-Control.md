@@ -20,7 +20,7 @@ then in your xaml
 | LoadingLineLargeLight               |   LoadingCircleLargeLight                               |
 | LoadingLineLight | LoadingCircleLight|
 
-| **Available Properti**es |  |
+| **Available Properti**es | Description |
 | ------------------------ | ------------------------------------------------------------ |
 | Foreground | you can change foreground brushes |
 | Background | you can change background brushes |
