@@ -1,17 +1,17 @@
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:Transfer ItemsSource="{Binding DataList}">
-            <controls:Transfer.ItemTemplate>
+<hc:Transfer ItemsSource="{Binding DataList}">
+            <hc:Transfer.ItemTemplate>
                 <DataTemplate>
                     <TextBlock Text="{Binding Name}"/>
                 </DataTemplate>
-            </controls:Transfer.ItemTemplate>
-        </controls:Transfer>
+            </hc:Transfer.ItemTemplate>
+        </hc:Transfer>
 ```
 ***
 
