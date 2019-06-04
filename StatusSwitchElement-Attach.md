@@ -20,16 +20,16 @@ StatusSwitchElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
- <ToggleButton IsChecked="True" Style="{StaticResource ToggleButtonCustom}" controls:StatusSwitchElement.HideUncheckedElement="True">
-                            <controls:StatusSwitchElement.CheckedElement>
+ <ToggleButton IsChecked="True" Style="{StaticResource ToggleButtonCustom}" hc:StatusSwitchElement.HideUncheckedElement="True">
+                            <hc:StatusSwitchElement.CheckedElement>
                                 <Border>
                                     <Ellipse Fill="{DynamicResource PrimaryBrush}" StrokeThickness="1" Stroke="{DynamicResource BorderBrush}"/>
                                 </Border>
-                            </controls:StatusSwitchElement.CheckedElement>
+                            </hc:StatusSwitchElement.CheckedElement>
                             <Border>
                                 <Ellipse Fill="{DynamicResource BorderBrush}" StrokeThickness="1" Stroke="{DynamicResource BorderBrush}"/>
                             </Border>
@@ -37,15 +37,7 @@ Now
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 StatusSwitchElement.SetHideUncheckedElement(control, True);
-```
-also you can get property value
-```
 StatusSwitchElement.GetHideUncheckedElement(control);
 ```
