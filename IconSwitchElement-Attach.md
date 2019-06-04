@@ -16,23 +16,17 @@ IconSwitchElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<ToggleButton controls:IconSwitchElement.GeometrySelected="{StaticResources Home}"/>
+<ToggleButton hc:IconSwitchElement.GeometrySelected="{StaticResources Home}"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 IconSwitchElement.SetGeometrySelected(control, Geometry);
-```
-also you can get property value
-```
+
 var geo = IconSwitchElement.GetGeometrySelected(control);
 ```
