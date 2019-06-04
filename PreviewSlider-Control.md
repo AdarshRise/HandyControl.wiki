@@ -1,20 +1,26 @@
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:PreviewSlider Value="500" Maximum="1000"/>
+<hc:PreviewSlider Value="500" Maximum="1000"/>
 ```
 if you want to show value, you should use **PreviewContent** like this
 ```
-<controls:PreviewSlider Name="PreviewSlider" Value="500" Maximum="1000">
-            <controls:PreviewSlider.PreviewContent>
+<hc:PreviewSlider Name="PreviewSlider" Value="500" Maximum="1000">
+            <hc:PreviewSlider.PreviewContent>
                 <Label Style="{StaticResource LabelPrimary}" Content="{Binding PreviewPosition,ElementName=PreviewSlider}" ContentStringFormat="{}{0:#0.0}"/>
-            </controls:PreviewSlider.PreviewContent>
-        </controls:PreviewSlider>
+            </hc:PreviewSlider.PreviewContent>
+        </hc:PreviewSlider>
 ```
+
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| Value  | slider value |
+| Maximum | maximum value |
+
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/PreviewSlider.gif)
