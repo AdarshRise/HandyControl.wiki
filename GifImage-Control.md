@@ -3,15 +3,15 @@ With GifImage control you can display GIF Animations.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
- <controls:GifImage  Width="400" Height="300">
-               <controls:GifImage.Source>
+ <hc:GifImage  Width="400" Height="300">
+               <hc:GifImage.Source>
                 <BitmapImage UriSource="/HandyControlDemo;component/Resources/Img/car_chase.gif"/>
-               </controls:GifImage.Source>
-           </controls:GifImage>
+               </hc:GifImage.Source>
+           </hc:GifImage>
 ```
 ***
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/GifImage.gif)
