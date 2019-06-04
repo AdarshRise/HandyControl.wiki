@@ -14,12 +14,12 @@ or you can bind progress and content
 ### Styles
 To use Brushes, you should set Style
 
-| **Available Properti**es | **Description**                                              |
-| ------------------------ | ------------------------------------------------------------ |
-| Style  | set style |
-| IsChecked | IsChecked |
-| Progress | Progress |
-| Content | Progress Text |
+| **Available Properti**es |
+| ------------------------ |
+| Style  |
+| IsChecked |
+| Progress |
+| Content |
 
 | Available Styles           |
 | ---------------------------- |
