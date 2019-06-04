@@ -3,28 +3,21 @@ This just replaces the standard ScrollViewer when you drop in the library, nothi
 ## Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Hidden">
+<hc:ScrollViewer HorizontalScrollBarVisibility="Auto" VerticalScrollBarVisibility="Hidden">
  
-</controls:ScrollViewer>
-```
-# Properties
-### Orientation
-By using this property, you can use it horizontally or vertically.
-```
-<controls:ScrollViewer Orientation="Horizontal">
- 
-</controls:ScrollViewer>
-```
-## IsEnableInertia
-```
-<controls:ScrollViewer IsEnableInertia="True">
- 
-</controls:ScrollViewer>
+</hc:ScrollViewer>
 ```
 
+| **Available Properti**es | 
+| ------------------------ |
+| Orientation  |
+| IsEnableInertia |
+| HorizontalScrollBarVisibility |
+| VerticalScrollBarVisibility |
+| IsPenetrating |
 ***
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/ScrollViewer.png)
