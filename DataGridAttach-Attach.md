@@ -40,23 +40,16 @@ DataGridAttach Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<DataGrid controls:DataGridAttach.ShowRowNumber="True"/>
+<DataGrid hc:DataGridAttach.ShowRowNumber="True"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 DataGridAttach.SetShowRowNumber(datagrid, true);
-```
-also you can get property value
-```
+
 DataGridAttach.GetShowRowNumber(datagrid);
 ```
