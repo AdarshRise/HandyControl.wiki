@@ -2,48 +2,32 @@ TextBox control represents a TextBox that allows you to define a placeholder to 
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:TextBox/>
+<hc:TextBox/>
 ```
-
-# Properties
-### ShowClearButton
-By activating it you can empty the content.
-```
-<controls:TextBox ShowClearButton="True"/>
-```
-### TextType
-By specifying it, you can control the input text
-```
- <controls:TextBox TextType="Mail"/>
-```
-Here are some different inputs that we have considered
-* Mail
-* Chinese
-* Common
-* Digits
-* Double
-* Int
-* NDouble
-* NInt
-* NnDouble
-* NnInt
-* NpDouble
-* NpInt
-* Number
-* PDouble
-* PInt
-* Phone
-* Url
 
 ### Attached Properties
 You can use Attached Properties, if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
-<controls:TextBox controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" controls:InfoElement.Necessary="True"/>
+<hc:TextBox hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" hc:InfoElement.Necessary="True"/>
 ```
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ShowClearButton  | By activating it you can empty the content |
+| TextType  |By specifying it, you can control the input text |
+
+| Available TextType | Available TextType | Available TextType |
+| ------------------ | ------------------ | ------------------ |
+| Mail               | NDouble            | Number             |
+| Chinese            | NInt               | PDouble            |
+| Common             | NnDouble           | PInt               |
+| Digits             | NnInt              | Phone              |
+| Double             | NpDouble           | Url                |
+| Int                | NpInt              |                    |
+
 ***
 
 ![](https://github.com/HandyOrg/HandyControl/blob/master/Resources/TextBox.jpg)
