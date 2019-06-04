@@ -1,63 +1,41 @@
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:SearchBar/>
+<hc:SearchBar/>
 ```
-# Properties
-### IsRealTime
-By Using it you can search when you type in realtime, without need to click on search button or hit enter.
-```
-<controls:SearchBar IsRealTime="True"/>
-```
-### ShowClearButton
-By Using it you can empty the content.
-```
-<controls:SearchBar ShowClearButton="True"/>
-```
-### TextType
-By specifying it, you can control the input text
-```
- <controls:SearchBar TextType="Mail"/>
-```
-Here are some different inputs that we have considered
-* Mail
-* Chinese
-* Common
-* Digits
-* Double
-* Int
-* NDouble
-* NInt
-* NnDouble
-* NnInt
-* NpDouble
-* NpInt
-* Number
-* PDouble
-* PInt
-* Phone
-* Url
 
 ### Attached Properties
 To use Attached Properties, you should set Style
-```
-<controls:SearchBar Style="{StaticResource SearchBarExtend}"/>
-```
+
 if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
- <controls:SearchBar controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" Style="{StaticResource SearchBarPlus}" controls:InfoElement.Necessary="True"/>
+ <hc:SearchBar controls:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" Style="{StaticResource SearchBarPlus}" hc:InfoElement.Necessary="True"/>
 ```
-***
 
-## SearchBar includes the following styles
-* * **SearchBarPlus**
-* * **SearchBarExtend**
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| IsRealTime  | By Using it you can search when you type in realtime, without need to click on search button or hit enter |
+| ShowClearButton | By Using it you can empty the content |
+| TextType | By specifying it, you can control the input text |
 
-## SearchBar Includes the following Events
-* * **SearchStarted**
+| Available TextType | Available TextType | Available TextType |
+| ------------------ | ------------------ | ------------------ |
+| Mail               | NDouble            | Number             |
+| Chinese            | NInt               | PDouble            |
+| Common             | NnDouble           | PInt               |
+| Digits             | NnInt              | Phone              |
+| Double             | NpDouble           | Url                |
+| Int                | NpInt              |                    |
+
+
+| Available Styles           | Available Events |
+| ---------------------------- | ---------------------------- |
+| SearchBarPlus | SearchStarted |
+| SearchBarExtend    |          |
+
 ***
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/SearchBar.png)
