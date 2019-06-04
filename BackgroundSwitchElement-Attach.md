@@ -20,25 +20,18 @@ BackgroundSwitchElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<Button controls:BackgroundSwitchElement.MouseHoverBackground="Red"/>
+<Button hc:BackgroundSwitchElement.MouseHoverBackground="Red"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 BackgroundSwitchElement.SetMouseHoverBackground(control, Brushes.Red);
 BackgroundSwitchElement.SetMouseDownBackground(control, Brushes.Red);
-```
-also you can get property value
-```
+
 BackgroundSwitchElement.GetMouseHoverBackground(control);
 BackgroundSwitchElement.GetMouseDownBackground(control);
 ```
