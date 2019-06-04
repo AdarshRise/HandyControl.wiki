@@ -9,6 +9,14 @@ To use the Window Control, you need to change Window to **BlurWindow** and set S
 ![](https://github.com/ghost1372/HandyControl/blob/master/Resources/BlurWindow.png)
 
 ***
+### Attached Properties
+
+you can use **WindowAttach** Attached Property for dragging window or any control. For more information about **WindowAttach**, see [here](WindowAttach-Attach)
+```
+ <hc:BlurWindow WindowAttach:IsDragElement="True" 
+...
+/>
+```
 
 # Shortcut
 you should use **GlobalShortcut.KeyBindings**
