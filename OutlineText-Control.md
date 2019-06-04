@@ -15,7 +15,7 @@ To use brushes, you should set **Stroke** and **Fill**
 | ------------------------ | ------------------------------------------------------------ |
 | Fill  | The color that fills in the text |
 | Stroke | The color that fills the border of the text |
-| StrokeThickness | Thickness of border text |
+| StrokeThickness | Thickness for text border |
 | Text | Text |
 
 ***
