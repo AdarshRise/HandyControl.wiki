@@ -3,42 +3,35 @@ The NumericUpDown control is used to increase or decrease a numeric value.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:NumericUpDown/>
+<hc:NumericUpDown/>
 ```
 
-# Properties
-### Minimum / Maximum
-By specifying a value for Minimum or Maximum you can set the range for legal values.
-```
-<controls:NumericUpDown Minimum="10" Maximum="100"/>
-```
-### ShowClearButton
-By activating it you can empty the content
-```
-<controls:NumericUpDown ShowClearButton="True"/>
-```
-### DecimalPlaces
-You can specify the number of decimal places
-```
-<controls:NumericUpDown DecimalPlaces="3"/>
-```
+
 ### Attached Properties
 To use Attached Properties, you should set Style
-```
-<controls:NumericUpDown Style="{StaticResource NumericUpDownPlus}"/>
-```
+
 if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
-<controls:NumericUpDown controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" Style="{StaticResource NumericUpDownPlus}" controls:InfoElement.Necessary="True"/>
+<hc:NumericUpDown hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" Style="{StaticResource NumericUpDownPlus}" hc:InfoElement.Necessary="True"/>
 ```
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| Minimum  | By specifying a value for Minimum you can set the range for legal values. |
+| Maximum | By specifying a value for Maximum you can set the range for legal values. |
+| ShowClearButton | By activating it you can empty the content |
+| DecimalPlaces | You can specify the number of decimal places |
 
-## NumericUpDown includes the following styles
-* * **NumericUpDownPlus**
-* * **NumericUpDownExtend**
+| Available Styles           |
+| ---------------------------- |
+| NumericUpDownPlus |
+| NumericUpDownExtend    |
+
+
+
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/NumericUpDown.png)
