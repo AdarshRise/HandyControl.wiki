@@ -2,48 +2,22 @@ Rate is a flexible UI component that allows users to intuitively rate by selecti
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:Rate Value="2"/>
+<hc:Rate Value="2"/>
 ```
-# Properties
-### Count
-By setting a value you can easily choose number of items the user can rate from.
-```
-<controls:Rate Value="5" Count="6"/>
-```
-### DefaultValue
-Sets the default value
-```
- <controls:Rate DefaultValue="3"/>
-```
-### AllowHalf
-You can give it a half score by enabling it
-```
- <controls:Rate AllowHalf="True"/>
-```
-### AllowClear
-By Using it, the rating can not be changed
-```
- <controls:Rate AllowClear="False"/>
-```
-### Icon
-You can change the default Icon by this Property, Be careful that you should use geometric images
-```
-<controls:Rate Icon="{StaticResource LoveGeometry}"/>
-```
-### ShowText
-Displays the score of the selected item
-```
-<controls:Rate Value="4.5" AllowHalf="True" ShowText="True"/>
-```
-### Foreground
-You can change the brush color of the image
-```
-<controls:Rate Foreground="{DynamicResource SuccessBrush}"/>
-```
+
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| Count  | By setting a value you can easily choose number of items the user can rate from |
+| DefaultValue | Sets the default value |
+| AllowHalf | You can give it a half score by enabling it |
+| AllowClear | By Using it, the rating can not be changed |
+| Icon | You can change the default Icon by this Property, Be careful that you should use geometric images |
+| ShowText | Displays the score of the selected item |
+| Foreground | You can change the brush color of the image |
 
 ***
 
