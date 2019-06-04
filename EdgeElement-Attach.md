@@ -32,25 +32,18 @@ EdgeElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<Button controls:EdgeElement.LeftContent="Test" controls:EdgeElement.ShowEdgeContent="True"/>
+<Button hc:EdgeElement.LeftContent="Test" hc:EdgeElement.ShowEdgeContent="True"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 BorderElement.SetLeftContent(control, "Test");
 BorderElement.SetShowEdgeContent(control, True);
 
-```
-also you can get property value
-```
 BorderElement.GetLeftContent(control);
 ```
