@@ -4,6 +4,8 @@
                <TextBlock Text="this is the content"/>
 </Border>
 ```
+you can use **BorderElement** Attached Property, For more information about **BorderElement**, see [here](BorderElement-Attach)
+
 | **Available styles**           |
 | ------------------------------ |
 | BorderHorizontallySplitter |
