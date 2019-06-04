@@ -16,23 +16,15 @@ VisualElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
- <Slider controls:VisualElement.HighlightBrush="Red"/>
+ <Slider hc:VisualElement.HighlightBrush="Red"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 VisualElement.SetHighlightBrush(control, Brushes.Red);
-```
-also you can get property value
-```
 VisualElement.GetHighlightBrush(control);
 ```
