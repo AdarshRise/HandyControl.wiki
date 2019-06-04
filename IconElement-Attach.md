@@ -24,25 +24,19 @@ IconElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<Button controls:IconElement.Geometry="{StaticResources Home}" controls:IconElement.Width="120" controls:IconElement.Height="80"/>
+<Button hc:IconElement.Geometry="{StaticResources Home}" hc:IconElement.Width="120" hc:IconElement.Height="80"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 IconElement.SetGeometry(button, Geometry);
 IconElement.SetHeight(button, 50);
 IconElement.SetWidth(button, 60);
-```
-also you can get property value
-```
+
 var geo = IconElement.GetGeometry(button);
 ```
