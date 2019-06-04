@@ -16,23 +16,17 @@ BorderElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<Button controls:BorderElement.CornerRadius="2"/>
+<Button hc:BorderElement.CornerRadius="2"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 BorderElement.SetCornerRadius(control, new System.Windows.CornerRadius(2));
-```
-also you can get property value
-```
+
 BorderElement.GetCornerRadius(control);
 ```
