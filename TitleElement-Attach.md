@@ -36,27 +36,19 @@ TitleElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<controls:NumericUpDown Style="{StaticResource NumericUpDownExtend}" controls:TitleElement.Title="Groups" controls:TitleElement.TitleWidth="50" controls:TitleElement.TitleAlignment="Left"/>
+<hc:NumericUpDown Style="{StaticResource NumericUpDownExtend}" hc:TitleElement.Title="Groups" hc:TitleElement.TitleWidth="50" hc:TitleElement.TitleAlignment="Left"/>
 
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 TitleElement.SetTitle(control, "Groups");
 TitleElement.SetTitleWidth(control, 50);
 TitleElement.SetTitleAlignment(control, HandyControl.Data.TitleAlignment.Left);
-
-```
-also you can get property value
-```
 TitleElement.GetTitle(control);
 ```
