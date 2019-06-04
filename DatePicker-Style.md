@@ -4,6 +4,10 @@ This just replaces the standard DatePicker when you drop in the library, nothing
 ```
  <DatePicker/>
 ```
+you can change calendar ui culture:
+```
+ConfigHelper.Instance.SetLang("en-us");
+```
 To use Attached Properties, you should set Style
 ```
 <DatePicker Style="{StaticResource DatePickerExtend}"/>
