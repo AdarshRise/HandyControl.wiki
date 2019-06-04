@@ -3,46 +3,43 @@ SideMenu is Menu that provides navigation for your app.
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:SideMenu>
-<controls:SideMenuItem Header="Overview">
-            <controls:SideMenuItem.Icon>
+<hc:SideMenu>
+<hc:SideMenuItem Header="Overview">
+            <hc:SideMenuItem.Icon>
                 <Image Source="/HandyControlDemo;component/Resources/Img/DevOps/DevOps-Overview.png" Width="24" Height="24"/>
-            </controls:SideMenuItem.Icon>
-            <controls:SideMenuItem Header="Summary">
-                <controls:SideMenuItem.Icon>
+            </hc:SideMenuItem.Icon>
+            <hc:SideMenuItem Header="Summary">
+                <hc:SideMenuItem.Icon>
                     <TextBlock Text="&#xf2cb;" Style="{StaticResource TextBlockFabricIcons}"/>
-                </controls:SideMenuItem.Icon>
-            </controls:SideMenuItem>
-            <controls:SideMenuItem Header="Dashboards">
-                <controls:SideMenuItem.Icon>
+                </hc:SideMenuItem.Icon>
+            </hc:SideMenuItem>
+            <hc:SideMenuItem Header="Dashboards">
+                <hc:SideMenuItem.Icon>
                     <TextBlock Text="&#xf246;" Style="{StaticResource TextBlockFabricIcons}"/>
-                </controls:SideMenuItem.Icon>
-            </controls:SideMenuItem>
-        </controls:SideMenuItem>
+                </hc:SideMenuItem.Icon>
+            </hc:SideMenuItem>
+        </hc:SideMenuItem>
 
-<controls:SideMenuItem Header="Test Plans">
-            <controls:SideMenuItem.Icon>
+<hc:SideMenuItem Header="Test Plans">
+            <hc:SideMenuItem.Icon>
                 <Image Source="/HandyControlDemo;component/Resources/Img/DevOps/DevOps-TestPlans.png" Width="24" Height="24"/>
-            </controls:SideMenuItem.Icon>
-            <controls:SideMenuItem Header="Test Plans">
-                <controls:SideMenuItem.Icon>
+            </hc:SideMenuItem.Icon>
+            <hc:SideMenuItem Header="Test Plans">
+                <hc:SideMenuItem.Icon>
                     <TextBlock Text="&#xf3ab;" Style="{StaticResource TextBlockFabricIcons}"/>
-                </controls:SideMenuItem.Icon>
-            </controls:SideMenuItem>
-        </controls:SideMenuItem>
-</controls:SideMenu>
+                </hc:SideMenuItem.Icon>
+            </hc:SideMenuItem>
+        </hc:SideMenuItem>
+</hc:SideMenu>
 ```
-# Properties
-### ExpandMode
-You can specify that all menus are open or just an open category
-* #### ShowOne
-* #### ShowAll
-* #### Accordion
-* #### Freedom
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ExpandMode  | You can specify that all menus are open or just an open category |
+| Header  | Side menu header text |
 
 ***
 
