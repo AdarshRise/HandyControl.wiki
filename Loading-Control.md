@@ -6,32 +6,24 @@ There are currently 2 types of loading controls
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
- <controls:LoadingLine/>
+ <hc:LoadingLine/>
+<hc:LoadingCircle/>
 ```
 
-# Properties
-### Foreground / Background
-you can change brushes in foreground and background
-```
-<controls:LoadingLine Foreground="BlueViolet" Background="{DynamicResource PrimaryBrush}"/>
-```
-Also, each control contains a number of styles
-```
-<controls:LoadingLine Style="{StaticResource LoadingLineLarge}"/>
-```
-## LoadingLine includes the following styles
-* * **LoadingLineLarge**
-* * **LoadingLineLargeLight**
-* * **LoadingLineLight**
+| Available Styles for LoadingLine | Available Styles for LoadingCircle |
+| -------------------------------- | -------------------------------- |
+| LoadingLineLarge             |    LoadingCircleLarge                              |
+| LoadingLineLargeLight               |   LoadingCircleLargeLight                               |
+| LoadingLineLight | LoadingCircleLight|
 
-## LoadingCircle includes the following styles
-* * **LoadingCircleLarge**
-* * **LoadingCircleLargeLight**
-* * **LoadingCircleLight**
+| **Available Properti**es |  |
+| ------------------------ | ------------------------------------------------------------ |
+| Foreground | you can change foreground brushes |
+| Background | you can change background brushes |
 
 ***
 
