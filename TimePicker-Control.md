@@ -3,41 +3,40 @@ TimePicker is a convenient way to get rid of boring time parsing and data valida
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:TimePicker/>
+<hc:TimePicker/>
 ```
 ## ListClock
 you can use another design for clock like list
 ```
-<controls:TimePicker Style="{StaticResource TimePickerPlus}">
-    <controls:TimePicker.Clock>
-        <controls:ListClock/>
-    </controls:TimePicker.Clock>
-</controls:TimePicker>
-```
-# Properties
-### ShowClearButton
-By activating it you can empty the content.
-```
-<controls:TimePicker ShowClearButton="True"/>
+<hc:TimePicker Style="{StaticResource TimePickerPlus}">
+    <hc:TimePicker.Clock>
+        <hc:ListClock/>
+    </hc:TimePicker.Clock>
+</hc:TimePicker>
 ```
 
 ### Attached Properties
 for use Attached Properties, you should set Style
-```
-<controls:TimePicker Style="{StaticResource TimePickerExtend}"/>
-```
-### TimePicker includes the following styles
-* TimePickerExtend
-* TimePickerPlus
 
  if you want to use Placeholder and other features you should use **InfoElement** Attached Property, For more information about **InfoElement**, see [here](InfoElement-Attach)
 ```
-<controls:TimePicker controls:InfoElement.TitleWidth="140" controls:InfoElement.Placeholder="Please Enter Content" controls:InfoElement.TitleAlignment="Left" controls:InfoElement.Title="Title" controls:InfoElement.Necessary="True"/>
+<hc:TimePicker hc:InfoElement.TitleWidth="140" hc:InfoElement.Placeholder="Please Enter Content" hc:InfoElement.TitleAlignment="Left" hc:InfoElement.Title="Title" hc:InfoElement.Necessary="True"/>
 ```
+
+| **Available Properti**es | **Description**                                              |
+| ------------------------ | ------------------------------------------------------------ |
+| ShowClearButton  | By activating it you can empty the content |
+
+
+| Available Styles           |
+| ---------------------------- |
+| TimePickerExtend |
+| TimePickerPlus |
+
 ***
 
 ![](https://github.com/handyorg/HandyControl/blob/master/Resources/TimePicker.jpg)
