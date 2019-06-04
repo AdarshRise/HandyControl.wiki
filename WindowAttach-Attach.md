@@ -16,23 +16,16 @@ WindowAttach Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
- <Border controls:WindowAttach.IsDragElement="True"/>
+ <Border hc:WindowAttach.IsDragElement="True"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
+
 ```
 WindowAttach.SetIsDragElement(control, True);
-```
-also you can get property value
-```
 WindowAttach.GetIsDragElement(control);
 ```
