@@ -20,25 +20,18 @@ PasswordBoxMonitor Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<PasswordBox controls:PasswordBoxMonitor.PasswordLength="10" controls:PasswordBoxMonitor.IsMonitoring="True"/>
+<PasswordBox hc:PasswordBoxMonitor.PasswordLength="10" hc:PasswordBoxMonitor.IsMonitoring="True"/>
 
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 PasswordBoxMonitor.SetPasswordLength(control, 10);
 PasswordBoxMonitor.IsMonitoring(control, True);
-```
-also you can get property value
-```
+
 PasswordBoxMonitor.GetPasswordLength(control);
 ```
