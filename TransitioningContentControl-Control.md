@@ -3,13 +3,13 @@ You can use TransitioningContentControl control if you want your content to run 
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:TransitioningContentControl>
+<hc:TransitioningContentControl>
  <Grid>
 
  </Grid>
-</controls:TransitioningContentControl>
+</hc:TransitioningContentControl>
 ```
