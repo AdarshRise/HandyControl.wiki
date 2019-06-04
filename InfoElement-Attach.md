@@ -28,28 +28,20 @@ InfoElement Contains
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 Now
 ```
-<ComboBox controls:InfoElement.Placeholder="Select Item" controls:InfoElement.Necessary="True" controls:InfoElement.Symbol="*" controls:InfoElement.ContentHeight="35"/>
+<ComboBox hc:InfoElement.Placeholder="Select Item" hc:InfoElement.Necessary="True" hc:InfoElement.Symbol="*" hc:InfoElement.ContentHeight="35"/>
 ```
 
 ## Usage in Code-Behind
-First add HandyControl Using
-```
-using HandyControl.Controls
-```
-Then
 ```
 InfoElement.SetPlaceholder(control, "Select Item");
 InfoElement.SetNecessary(control, True);
 InfoElement.SetSymbol(control, "*");
 InfoElement.ContentHeight(control, 35);
 
-```
-also you can get property value
-```
 InfoElement.GetPlaceholder(control);
 ...
 ```
