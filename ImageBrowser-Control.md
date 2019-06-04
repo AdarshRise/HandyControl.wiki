@@ -3,11 +3,11 @@ With ImageBrowser control, you can display your own images, including features l
 # Usage
 First add HandyControl refrence
 ```
-xmlns:controls="https://handyorg.github.io/handycontrol"
+xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
 then in your xaml
 ```
-<controls:ImageViewer Background="{DynamicResource BackgroundBrush}" ImageSource="/HandyControlDemo;component/Resources/Img/1.jpg"/>
+<hc:ImageViewer Background="{DynamicResource BackgroundBrush}" ImageSource="/HandyControlDemo;component/Resources/Img/1.jpg"/>
 ```
 also you can use it in Code-Behind without using xaml
 ```
