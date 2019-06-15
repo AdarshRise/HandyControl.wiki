@@ -1,10 +1,10 @@
 ## Welcome to HandyControl
 HandyControl is a WPF control library that rewrites almost all native styles and includes more than 50 additional controls (increasingly).
 ### Requirements
-* .Net >= 4.0
+* .Net >= 4.0 or .Net Core >= 3.0
 * OS >= win7
-* IDE >= vs2017
-* C# >= 7.0
+* IDE >= vs2019
+* C# >= 7.3
 
 ### Source Structure
 
