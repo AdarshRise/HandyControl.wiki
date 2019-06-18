@@ -50,6 +50,7 @@
   + [Controls](Controls)
     + [AnimationPath](AnimationPath-Control)
     + [Badge](Badge-Control)
+    + [ButtonGroup](ButtonGroup-Control)
     + [CalendarWithClock](CalendarWithClock-Control)
     + [Carousel](Carousel-Control)
     + [ChatBubble](ChatBubble-Control)
