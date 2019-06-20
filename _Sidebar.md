@@ -53,6 +53,7 @@
     + [ButtonGroup](ButtonGroup-Control)
     + [CalendarWithClock](CalendarWithClock-Control)
     + [Carousel](Carousel-Control)
+    + [Card](Card-Control)
     + [ChatBubble](ChatBubble-Control)
     + [CirclePanel](CirclePanel-Control)
     + [CircleProgressBar](CircleProgressBar-Control)
