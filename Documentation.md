@@ -149,6 +149,11 @@ The list of controls with documentation are listed below:
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaterfallPanel-Control">WaterfallPanel</td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaveProgressBar-Control">WaveProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
+</tr>
+<tr>
+<td></td>
+<td></td>
+<td></td>
 <td></td>
 </tr>
 </table>
