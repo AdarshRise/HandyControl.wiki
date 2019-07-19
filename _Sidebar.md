@@ -72,6 +72,7 @@
     + [Gravatar](Gravatar-Control)
     + [Grid](Grid-Control)
     + [Growl](Growl-Control)
+    + [ImageBlock](ImageBlock-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
     + [Magnifier](Magnifier-Control)
