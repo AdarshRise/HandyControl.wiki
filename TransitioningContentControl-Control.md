@@ -13,3 +13,6 @@ then in your xaml
  </Grid>
 </hc:TransitioningContentControl>
 ```
+| **Available Property** | **Description**                                             |
+| ---------------------- | ----------------------------------------------------------- |
+| Transition | Page loading animation [**DefaultTransition**, **Normal**, **UpTransition**, **DownTransition**]                                        |
