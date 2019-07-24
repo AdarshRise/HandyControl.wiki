@@ -52,3 +52,9 @@ Represents a control that limits the input text to the format determined by the 
 | Text |	Content of the MaskedTextBox. (Inherited from System.Windows.Controls.TextBox) |
 | Value |	Gets or sets the value of the MaskedTextBox. (Inherited from Xceed.Wpf.Toolkit.Primitives.ValueRangeTextBox) |
 | ValueDataType |	Gets or sets the Type of the value. (Inherited from Xceed.Wpf.Toolkit.Primitives.ValueRangeTextBox) |
+
+## Supported Events
+| Event| Description |
+| --- | --- |
+| QueryTextFromValue |	Raised when an attempt is made to convert the specified value into its string representation. (Inherited from Xceed.Wpf.Toolkit.Primitives.ValueRangeTextBox) |
+| QueryValueFromText |	Raised when an attempt is made to extract a value from the specified text. (Inherited from Xceed.Wpf.Toolkit.Primitives.ValueRangeTextBox) |
