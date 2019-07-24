@@ -3,7 +3,7 @@ The list of controls with documentation are listed below:
 ## Controls and Styles included in [HandyControls](https://github.com/ghost1372/HandyControls) (**This is a custom version based on original HandyControl**)
 <table>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/AddedFeatures-Custom">Added Features</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CustomFeatures">Custom Features</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/MaskedTextBox-Custom">MaskedTextBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/BusyIndicator-Custom">BusyIndicator</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/LoadingIndicator-Custom">LoadingIndicator</a></td>
