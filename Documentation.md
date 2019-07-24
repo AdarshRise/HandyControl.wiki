@@ -1,5 +1,22 @@
 The list of controls with documentation are listed below:
 
+## Controls and Styles included in [HandyControls](https://github.com/ghost1372/HandyControls) (**This is a custom version based on original HandyControl**)
+<table>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/AddedFeatures-Custom">Added Features</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/MaskedTextBox-Custom">MaskedTextBox</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/BusyIndicator-Custom">BusyIndicator</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/LoadingIndicator-Custom">LoadingIndicator</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianCalendar-Custom">PersianCalendar</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianDatePicker-Custom">PersianDatePicker</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianCalendarWithClock-Custom">PersianCalendarWithClock</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/MainContentBackground-Custom">MainContentBackground</a></td>
+</tr>
+</table>
+
+
 ## Controls included
 ### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
