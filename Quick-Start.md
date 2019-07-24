@@ -13,6 +13,12 @@ in this way you dont need to add anything after installing hc, create new projec
 ```
 Install-Package HandyControl
 ```
+or you can use custom version based on handycontrol
+
+[Install-Package HandyControls](https://www.nuget.org/packages/HandyControls)
+```
+Install-Package HandyControls
+```
 ### Add code in App.xaml as follows
 ```XML
 <Application.Resources>
