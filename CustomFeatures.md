@@ -1,3 +1,4 @@
+# This page will be updated
 Added Support **Content** to **ToggleButtonSwitch** style
 ```
 <ToggleButton Style="{StaticResource ToggleButtonSwitch}" Content="Add To Startup"/>
