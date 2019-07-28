@@ -35,14 +35,3 @@ RegistryHelper.DeleteKey("myKey", "myFolder", True);
 ```
 
 ***
-### Added Main Content Background and LiveStyle Background
-``` 
-<hc:MainContentBackground hc:BorderElement.CornerRadius="5">
-    <Button Content="Click" Width="200"/>
-</hc:MainContentBackground>
-
-// OR
-<hc:MainContentBackground Background="White" Style="{StaticResource LiveStyle}">
-    <Button Content="Click" Width="200"/>
-</hc:MainContentBackground>
-```
