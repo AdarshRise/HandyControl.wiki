@@ -14,6 +14,10 @@ The list of controls with documentation are listed below:
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianCalendarWithClock-Custom">PersianCalendarWithClock</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/MainContentBackground-Custom">MainContentBackground</a></td>
 </tr>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/NeonLabel-Custom">NeonLabel</a></td>
+
+</tr>
 </table>
 
 
