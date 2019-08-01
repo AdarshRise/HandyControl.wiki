@@ -53,6 +53,44 @@ Growl.Info(new GrowlInfo {
                         }
                     });
 ```
+
+***
+***
+### Update:
+now you can use growl in desktop
+```
+Growl.InfoGlobal("GrowlInfo");
+//OR
+Growl.SuccessGlobal("GrowlSuccess");
+// OR
+Growl.WarningGlobal(new GrowlInfo
+            {
+                Message = "GrowlWarning",
+                CancelStr = "Ignore",
+                ActionBeforeClose = isConfirmed =>
+                {
+                    Growl.InfoGlobal(isConfirmed.ToString());
+                    return true;
+                }
+            });
+// OR
+Growl.ErrorGlobal("GrowlError");
+// OR
+Growl.AskGlobal("GrowlAsk", isConfirmed =>
+            {
+                Growl.InfoGlobal(isConfirmed.ToString());
+                return true;
+            });
+// OR
+Growl.FatalGlobal(new GrowlInfo
+            {
+                Message = "GrowlFatal",
+                ShowDateTime = false
+            });
+// And for Clearing growls
+Growl.ClearGlobal();
+```
+
 # Properties
 |Member Name|Type|Description|Default|
 |--- |--- |--- |--- |
