@@ -85,6 +85,7 @@
     + [ProgressButton](ProgressButton-Control)
     + [RangeSlider](RangeSlider-Control)
     + [Rate](Rate-Control)
+    + [RunningBlock](RunningBlock-Control)
     + [ScrollViewer](ScrollViewer-Control)
     + [SearchBar](SearchBar-Control)
     + [Shield](Shield-Control)
