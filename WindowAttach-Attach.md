@@ -11,6 +11,10 @@ WindowAttach Contains
 <td>IsDragElement</td>
 <td>Gets or sets Objects Draggable</td>
 </tr>
+<tr>
+<td>IgnoreAltF4</td>
+<td>Gets or sets Ability to close Windows with Alt+F4</td>
+</tr>
 </table>
 
 ## Usage in Xaml
@@ -21,6 +25,10 @@ xmlns:hc="https://handyorg.github.io/handycontrol"
 Now
 ```
  <Border hc:WindowAttach.IsDragElement="True"/>
+```
+and for IgnoreAltF4
+```
+ hc:WindowAttach.IgnoreAltF4="True"
 ```
 
 ## Usage in Code-Behind
