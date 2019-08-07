@@ -191,18 +191,19 @@ HandyControl Support Attached Property for Some Controls
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/EdgeElement-Attach">EdgeElement</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/GlobalShortcut-Attach">GlobalShortcut</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/IconElement-Attach">IconElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/IconSwitchElement-Attach">IconSwitchElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/InfoElement-Attach">InfoElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/LinkElement-Attach">LinkElement</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/LinkElement-Attach">LinkElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PanelElement-Attach">PanelElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PasswordBoxMonitor-Attach">PasswordBoxMonitor</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/StatusSwitchElement-Attach">StatusSwitchElement</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/TipElement-Attach">TipElement</a></td>
 </tr>
 <tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/TipElement-Attach">TipElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/TitleElement-Attach">TitleElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/VisualElement-Attach">VisualElement</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WindowAttach-Attach">WindowAttach</a></td>
