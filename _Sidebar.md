@@ -6,6 +6,7 @@
     + [BorderElement](BorderElement-Attach)
     + [DataGridAttach](DataGridAttach-Attach)
     + [EdgeElement](EdgeElement-Attach)
+    + [GlobalShortcut](GlobalShortcut-Attach)
     + [IconElement](IconElement-Attach)
     + [IconSwitchElement](IconSwitchElement-Attach)
     + [InfoElement](InfoElement-Attach)
