@@ -16,6 +16,7 @@ The list of controls with documentation are listed below:
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/NeonLabel-Custom">NeonLabel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/SpeedoMeter-Custom">SpeedoMeter</a></td>
 
 </tr>
 </table>
