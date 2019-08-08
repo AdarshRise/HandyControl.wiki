@@ -55,3 +55,8 @@ BusyIndicator makes it easy to let the user know when an application is busy. Si
 |IsContentVisible|	Gets or sets a value indicating whether the BusyContent is visible.|
 |OverlayStyle	|Gets or sets a Style object representing the style to use for the overlay. By default, null.|
 |ProgressBarStyle|	Gets or sets a Style object representing the style to use for the progress bar. By default, null.|
+
+
+***
+
+![BusyIndicator](https://github.com/ghost1372/HandyControls/blob/master/Resources/Indicator.gif)
