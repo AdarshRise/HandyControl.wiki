@@ -15,4 +15,4 @@
 
 ***
 
-![SpeedoMeter](https://github.com/ghost1372/HandyControls/blob/master/Resources/SpeedoMeter.gif)
+![SpeedoMeter](https://github.com/ghost1372/HandyControls/blob/develop/Resources/SpeedoMeter.gif)
