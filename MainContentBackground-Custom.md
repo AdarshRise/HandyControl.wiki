@@ -11,3 +11,6 @@ for live style use style
                     <Button Content="Click" Width="200"/>
  </hc:MainContentBackground>
 ```
+
+***
+![MCBackgroundLiveStyle](https://github.com/ghost1372/HandyControls/blob/develop/Resources/MCBackgroundLiveStyle.gif)
