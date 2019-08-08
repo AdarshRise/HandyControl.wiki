@@ -15,4 +15,4 @@ LoadingIndicators is a collection of 8 animated loading indicators.
 ***
 
 
-![LoadingIndicator](https://github.com/ghost1372/HandyControls/blob/master/Resources/Indicator.gif)
+![LoadingIndicator](https://github.com/ghost1372/HandyControls/blob/develop/Resources/Indicator.gif)
