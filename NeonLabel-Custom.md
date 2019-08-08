@@ -47,3 +47,6 @@ public Demo()
                 neon.Next(NeonLabelType.ScrollToEnd, null, 4);
         }
 ```
+
+***
+![NeonLabel](https://github.com/ghost1372/HandyControls/blob/develop/Resources/NeonLabel.gif)
