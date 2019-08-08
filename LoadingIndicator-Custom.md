@@ -12,3 +12,7 @@ LoadingIndicators is a collection of 8 animated loading indicators.
                             <hc:LoadingIndicator SpeedRatio="{Binding SpeedRatio}" Style="{DynamicResource LoadingIndicatorWaveStyle}"/>
 ```
 
+***
+
+
+![LoadingIndicator](https://github.com/ghost1372/HandyControls/blob/master/Resources/Indicator.gif)
