@@ -59,4 +59,4 @@ BusyIndicator makes it easy to let the user know when an application is busy. Si
 
 ***
 
-![BusyIndicator](https://github.com/ghost1372/HandyControls/blob/master/Resources/Indicator.gif)
+![BusyIndicator](https://github.com/ghost1372/HandyControls/blob/develop/Resources/Indicator.gif)
