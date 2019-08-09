@@ -19,9 +19,11 @@ The list of controls with documentation are listed below:
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/SpeedoMeter-Custom">SpeedoMeter</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/IsSingleInstance-Custom">IsSingleInstance</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RegistryHelper-Custom">RegistryHelper</a></td>
+</tr>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/CryptographyHelper-Custom">CryptographyHelper</a></td>
 
 </tr>
-
 </table>
 
 
