@@ -17,6 +17,12 @@ The list of controls with documentation are listed below:
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/NeonLabel-Custom">NeonLabel</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/SpeedoMeter-Custom">SpeedoMeter</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/IsSingleInstance-Custom">IsSingleInstance</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/RegistryHelper-Custom">RegistryHelper</a></td>
+
+</tr>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Input-Custom">Input</a></td>
 
 </tr>
 </table>
