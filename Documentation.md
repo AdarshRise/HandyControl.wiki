@@ -6,7 +6,8 @@ The list of controls with documentation are listed below:
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/MainContentBackground-Custom">MainContentBackground</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/MaskedTextBox-Custom">MaskedTextBox</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/BusyIndicator-Custom">BusyIndicator</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/LoadingIndicator-Custom">LoadingIndicator</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/NeonLabel-Custom">NeonLabel</a></td>
+
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianCalendar-Custom">PersianCalendar</a></td>
@@ -18,7 +19,8 @@ The list of controls with documentation are listed below:
 
 </tr>
 <tr>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/NeonLabel-Custom">NeonLabel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/LoadingIndicator-Custom">LoadingIndicator</a></td>
+
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/SpeedoMeter-Custom">SpeedoMeter</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/IsSingleInstance-Custom">IsSingleInstance</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RegistryHelper-Custom">RegistryHelper</a></td>
