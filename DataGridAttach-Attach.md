@@ -35,6 +35,10 @@ DataGridAttach Contains
 <td>ShowRowNumber</td>
 <td>Gets or sets a value indicating whether the Row Numbers should be shown.</td>
 </tr>
+<tr>
+<td>ApplyDefaultStyle</td>
+<td></td>
+</tr>
 </table>
 
 ## Usage in Xaml
