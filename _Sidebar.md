@@ -73,6 +73,7 @@
     + [Gravatar](Gravatar-Control)
     + [Grid](Grid-Control)
     + [Growl](Growl-Control)
+    + [HoneycombPanel](HoneycombPanel-Control)
     + [ImageBlock](ImageBlock-Control)
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
