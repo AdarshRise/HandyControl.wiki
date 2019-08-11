@@ -205,6 +205,6 @@ HandyControl Support Attached Property for Some Controls
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/CryptographyHelper-Custom">CryptographyHelper</a></td>
-
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/InIHelper-Custom">InIHelper</a></td>
 </tr>
 </table>
