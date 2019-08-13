@@ -3,10 +3,7 @@ In the Usercontrol, Windows, or ResourcesDictionary add the following code:
 ```xaml
 xmlns:hc="https://handyorg.github.io/handycontrol"
 ```
-Now, to get the controls, first write the namespace to appear in the control list like this:
-```
-<hc:LoadingCircle/>
-```
+
 ### [Controls](https://github.com/ghost1372/HandyControl/wiki/Controls)
 <table>
 <tr>
