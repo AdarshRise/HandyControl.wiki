@@ -148,7 +148,6 @@ The list of controls with documentation are listed below:
 
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WaveProgressBar-Control">WaveProgressBar</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Window-Control">Window</a></td>
-<td></td>
 </tr>
 </table>
 
@@ -180,6 +179,15 @@ HandyControl Support Attached Property for Some Controls
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/WindowAttach-Attach">WindowAttach</a></td>
 </tr>
 </table>
+
+## Converters and ControlCommands
+| <a href="https://github.com/ghost1372/Handycontrol/wiki/Converters">Converters</a> | <a href="https://github.com/ghost1372/Handycontrol/wiki/ControlCommands">ControlCommands</a> |
+| ---------- | -------------- |
+
+
+
+***
+
 
 ## Features included in [HandyControls](https://github.com/ghost1372/HandyControls) (**This is a custom version based on original HandyControl**)
 <table>
