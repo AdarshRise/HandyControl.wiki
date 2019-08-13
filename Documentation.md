@@ -180,8 +180,8 @@ HandyControl Support Attached Property for Some Controls
 </tr>
 </table>
 
-## Converters and ControlCommands
-| <a href="https://github.com/ghost1372/Handycontrol/wiki/Converters">Converters</a> | <a href="https://github.com/ghost1372/Handycontrol/wiki/ControlCommands">ControlCommands</a> |
+### [Tools](https://github.com/ghost1372/HandyControl/wiki/Tools)
+| [Converters](https://github.com/ghost1372/HandyControl/wiki/Converters) | [ControlCommands](https://github.com/ghost1372/HandyControl/wiki/ControlCommands) |
 | ---------- | -------------- |
 
 
