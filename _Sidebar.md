@@ -92,6 +92,7 @@
     + [SearchBar](SearchBar-Control)
     + [Shield](Shield-Control)
     + [SideMenu](SideMenu-Control)
+    + [Sprite](Sprite-Control)
     + [StepBar](StepBar-Control)
     + [TabControl](TabControl-Control)
     + [Tag](Tag-Control)
