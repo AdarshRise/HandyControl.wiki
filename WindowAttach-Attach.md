@@ -15,6 +15,10 @@ WindowAttach Contains
 <td>IgnoreAltF4</td>
 <td>Gets or sets Ability to close Windows with Alt+F4</td>
 </tr>
+<tr>
+<td>ShowInTaskManagerProperty</td>
+<td></td>
+</tr>
 </table>
 
 ## Usage in Xaml
