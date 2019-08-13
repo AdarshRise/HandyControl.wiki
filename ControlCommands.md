@@ -4,3 +4,4 @@
 | OpenLinkCommand | 
 | ShutdownAppCommand | 
 | PushMainWindow2TopCommand |
+| CloseWindowCommand |
