@@ -81,6 +81,7 @@
     + [ImageBrowser](ImageBrowser-Control)
     + [Loading](Loading-Control)
     + [Magnifier](Magnifier-Control)
+    + [Notifcation](Notifcation-Control)
     + [NotifyIcon](NotifyIcon-Control)
     + [NumericUpDown](NumericUpDown-Control)
     + [OutlineText](OutlineText-Control)
