@@ -50,7 +50,7 @@ xmlns:hc="https://handyorg.github.io/handycontrol"
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/Magnifier-Control">Magnifier</a></td>
-<td><a href="https://github.com/ghost1372/HandyControl/wiki/NotifyIcon-Control">Notifcation</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/Notification-Control">Notification</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/NotifyIcon-Control">NotifyIcon</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/NumericUpDown-Control">NumericUpDown</a></td>
 </tr>
