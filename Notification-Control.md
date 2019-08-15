@@ -20,4 +20,9 @@ then in your cs class call notification
 ```
 Notification.Show(new AppNotification(), ShowAnimation.Fade, True);
 ```
+| Animation |
+| --------- |
+| Fade |
+| HorizontalMove |
+| verticalMove |
 ***
