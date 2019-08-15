@@ -220,4 +220,7 @@ HandyControl Support Attached Property for Some Controls
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/AppHost-Custom">AppHost</a></td>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/UpdateHelper-Custom">UpdateHelper</a></td>
 </tr>
+<tr>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/DateHelper-Custom">DateHelper</a></td>
+</tr>
 </table>
