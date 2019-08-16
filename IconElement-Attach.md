@@ -13,7 +13,7 @@ IconElement Contains
 </tr>
 <tr>
 <td>Width</td>
-<td>Gets or sets the suggested height of the Geometry.</td>
+<td>Gets or sets the suggested Width of the Geometry.</td>
 </tr>
 <tr>
 <td>Height</td>
