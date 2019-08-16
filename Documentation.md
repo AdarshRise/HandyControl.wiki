@@ -2,14 +2,24 @@
 
 HandyControl supports the following languages:
 
-* Chinese (zh-cn)
+* Chinese (zh-cn) [Default]
 * English (en)
 * Persian (fa)
 * French (fr)
 
-set language
+Set Language
 ```
+//Chinese
+ConfigHelper.Instance.SetLang("zh-cn");
+
+//English
 ConfigHelper.Instance.SetLang("en");
+
+//Persian
+ConfigHelper.Instance.SetLang("fa");
+
+//French
+ConfigHelper.Instance.SetLang("fr");
 ```
 
 ## The list of controls and Styles with documentation are listed below:
