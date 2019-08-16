@@ -1,4 +1,14 @@
-The list of controls with documentation are listed below:
+### HandyControl supports Chinese and English languages All the text of the controls and messages will change with this, use this method to change the language
+for english:
+```
+ConfigHelper.Instance.SetLang("en");
+```
+for chinese:
+```
+ConfigHelper.Instance.SetLang("zh-cn");
+```
+
+## The list of controls and Styles with documentation are listed below:
 
 ### [Styles](https://github.com/ghost1372/HandyControl/wiki/Styles)
 <table>
