@@ -3,6 +3,14 @@ for english:
 ```
 ConfigHelper.Instance.SetLang("en");
 ```
+for persian:
+```
+ConfigHelper.Instance.SetLang("fa");
+```
+for french:
+```
+ConfigHelper.Instance.SetLang("fr");
+```
 for chinese:
 ```
 ConfigHelper.Instance.SetLang("zh-cn");
