@@ -1,19 +1,15 @@
 ### HandyControl supports Chinese and English languages All the text of the controls and messages will change with this, use this method to change the language
-for english:
+
+HandyControl supports the following languages:
+
+* Chinese (zh-cn)
+* English (en)
+* Persian (fa)
+* French (fr)
+
+set language
 ```
 ConfigHelper.Instance.SetLang("en");
-```
-for persian:
-```
-ConfigHelper.Instance.SetLang("fa");
-```
-for french:
-```
-ConfigHelper.Instance.SetLang("fr");
-```
-for chinese:
-```
-ConfigHelper.Instance.SetLang("zh-cn");
 ```
 
 ## The list of controls and Styles with documentation are listed below:
