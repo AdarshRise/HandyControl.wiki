@@ -13,6 +13,15 @@ PanelElement Contains
 </tr>
 </table>
 
+|Available Behaviors|
+| ---------------- |
+| BehaviorXY200 |
+| BehaviorX200 |
+| BehaviorY200 |
+| BehaviorXY400 |
+| BehaviorX400 |
+| BehaviorY400 |
+
 ## Usage in Xaml
 First add HandyControl NameSpace
 ```
