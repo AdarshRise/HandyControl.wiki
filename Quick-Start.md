@@ -4,6 +4,8 @@ Follow these steps to use the HandyControl in your application.
 just download and install handycontrol template from marketplace.
 in this way you dont need to add anything after installing hc, create new project with handycontrol template
 
+![HandyControl-VSIX](https://github.com/ghost1372/HandyControls/blob/develop/Resources/vsixTemplate.png)
+
 | [HandyControl](https://marketplace.visualstudio.com/items?itemName=HandyOrg.handycontrolforvs2019) | [HandyControls (Custom Version)](https://marketplace.visualstudio.com/items?itemName=MahdiHosseini.HandyControls) |
 | ------------- | --------- |
 
