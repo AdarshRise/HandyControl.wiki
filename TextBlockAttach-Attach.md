@@ -9,7 +9,7 @@ TextBlockAttach Contains
 </tr>
 <tr>
 <td>AutoTooltip</td>
-<td></td>
+<td>Get or Set Tooltip</td>
 </tr>
 </table>
 
