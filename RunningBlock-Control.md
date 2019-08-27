@@ -27,7 +27,12 @@ OR you can put any content
 | **Available Properti**es | **Description**                                              |
 | ------------------------ | ------------------------------------------------------------ |
 | Duration | Specifies the duration of the animation motion  |
-| IsRunning | |
+| IsRunning | Get or Set Move object |
+| AutoReverse | Get or Set Object Move Reverse or not |
+| Orientation | Get or Set Orientation |
+| Runaway |  |
+| AutoRun | Get or Set Autorun Object |
+
 
 ***
 
