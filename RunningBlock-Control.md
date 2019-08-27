@@ -29,7 +29,7 @@ OR you can put any content
 | Duration | Specifies the duration of the animation motion  |
 | IsRunning | Get or Set Move object |
 | AutoReverse | Get or Set Object Move Reverse or not |
-| Orientation | Get or Set Orientation |
+| Orientation | Get or Set Object Move Orientation |
 | Runaway |  |
 | AutoRun | Get or Set Autorun Object |
 
