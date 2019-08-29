@@ -88,6 +88,7 @@
     + [OutlineText](OutlineText-Control)
     + [Pagination](Pagination-Control)
     + [PasswordBox](PasswordBox-Control)
+    + [PopupWindow](PopupWindow-Control)
     + [PreviewSlider](PreviewSlider-Control)
     + [ProgressButton](ProgressButton-Control)
     + [RangeSlider](RangeSlider-Control)
