@@ -44,6 +44,11 @@ private void ButtonPush_OnClick(object sender, RoutedEventArgs e) => NotifyIconC
 | Visibility | Show or hide NotifyIcon |
 | Icon | NotifyIcon icon |
 
+## BallonTip
+```
+NotifyIcon.ShowBalloonTip("HandyControl", "Hello", NotifyIconInfoType.None, ContextMenuIsShow ? MessageToken.NotifyIconDemo : MessageToken.NotifyIconContextDemo);
+
+```
 ***
 
 ![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/NotifyIcon.png)
