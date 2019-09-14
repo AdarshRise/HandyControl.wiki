@@ -1,7 +1,5 @@
 you can use UpdateHelper for checking application updates
 
-there is 2 Method 
-
 | Available Methods | Description |
 |------------------ | ----------- |
 | CheckForUpdate | Use an uploaded xml file on the web to check if the update is available |
