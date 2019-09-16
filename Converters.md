@@ -20,3 +20,5 @@
 | String2VisibilityConverter |
 | String2VisibilityReConverter |
 | TreeViewItemMarginConverter |
+| ThicknessSplitConverter |
+| CornerRadiusSplitConverter |
