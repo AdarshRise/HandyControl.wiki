@@ -100,6 +100,7 @@
     + [SideMenu](SideMenu-Control)
     + [SimplePanel](SimplePanel-Control)
     + [SimpleItemsControl](SimpleItemsControl-Control)
+    + [SplitButton](SplitButton-Control)
     + [Sprite](Sprite-Control)
     + [StepBar](StepBar-Control)
     + [TabControl](TabControl-Control)
