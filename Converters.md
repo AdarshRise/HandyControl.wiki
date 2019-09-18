@@ -22,3 +22,4 @@
 | TreeViewItemMarginConverter |
 | ThicknessSplitConverter |
 | CornerRadiusSplitConverter |
+| ColLayoutConverter |
