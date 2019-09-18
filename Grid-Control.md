@@ -26,13 +26,15 @@ You must use **hc:Row** to use the row and **hc:Col** for column
 | Offset |  |
 | Layout |  |
 
-for using **Layout** you must first add refrence to Extension
+for using **Layout** (xs, sm, md, lg, xl)
 ```
- xmlns:extension="clr-namespace:HandyControl.Tools.Extension;assembly=HandyControl"
-```
-now
-```
- <hc:Col Layout="{extension:ColLayout Xs=8, Sm=6, Md=4, Lg=3, Xl=1}"/>
+ <hc:Col Layout="8, 6, 4, 3, 1}"/>
+
+// OR
+
+ <hc:Col Layout="8 6 4 3 1}"/>
+
+
 ```
 
 ***
