@@ -2,7 +2,7 @@
   + [Quick Start](Quick-Start)
 * [Documentation](Documentation)
   + [Tools](Tools)
-    + [Converters](ControlCommands)
+    + [Converters](Converter)
     + [ControlCommands](ControlCommands)
   + [Attached Properties](Attached-Properties)
     + [BackgroundSwitchElement](BackgroundSwitchElement-Attach)
