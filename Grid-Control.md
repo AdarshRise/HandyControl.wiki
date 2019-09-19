@@ -23,8 +23,8 @@ You must use **hc:Row** to use the row and **hc:Col** for column
 | **Available Properti**es for Col | **Available Properties for Row**                |
 | ------------------------ | ------------------------------------------------------------ |
 | Span | Gutter |
-| Offset |  |
-| Layout |  |
+| Offset (Gets or sets a value that determines grid columns offset ) | |
+| Layout (Gets or sets a value that determines grid columns for XS(extra small), SM(small), MD(medium), LG(large), XL(extra large) devices.) | |
 
 for using **Layout** (xs, sm, md, lg, xl)
 ```
@@ -34,7 +34,12 @@ for using **Layout** (xs, sm, md, lg, xl)
 
  <hc:Col Layout="8 6 4 3 1}"/>
 
+// OR
 
+//Add refrence
+xmlns:extension="clr-namespace:HandyControl.Tools.Extension;assembly=HandyControl"
+
+<hc:Col Layout="{extension:ColLayout Xs=8, Sm=6, Md=4, Lg=3, Xl=1}">
 ```
 
 ***
