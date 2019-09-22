@@ -4,6 +4,7 @@
   + [Tools](Tools)
     + [Converters](Converters)
     + [ControlCommands](ControlCommands)
+    + [HatchBrushGenerator](HatchBrushGenerator)
   + [Attached Properties](Attached-Properties)
     + [BackgroundSwitchElement](BackgroundSwitchElement-Attach)
     + [BorderElement](BorderElement-Attach)
