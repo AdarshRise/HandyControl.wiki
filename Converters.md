@@ -23,4 +23,3 @@
 | ThicknessSplitConverter |
 | CornerRadiusSplitConverter |
 | ColLayoutConverter |
-| HatchBrushConverter |
