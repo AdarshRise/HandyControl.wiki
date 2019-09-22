@@ -62,3 +62,6 @@ now you can use hatch
 | SmallGrid | SmallCheckerBoard | LargeCheckerBoard | OutlinedDiamond |
 | SolidDiamond |
 
+| Available Methods | |
+| --------------- | ----- |
+| GetHashCode | GetHatchBrush |
