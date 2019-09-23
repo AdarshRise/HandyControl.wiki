@@ -19,6 +19,9 @@ then in your xaml
 | ShowText | Displays the score of the selected item |
 | Foreground | You can change the brush color of the image |
 
+| **Available Event** | 
+| -- |
+| ValueChanged |
 ***
 
 ![](https://github.com/HandyOrg/HandyOrgResource/blob/master/HandyControl/Resources/Rate.png)
