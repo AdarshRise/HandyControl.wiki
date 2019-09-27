@@ -73,6 +73,7 @@
     + [Dialog](Dialog-Control)
     + [FlipClock](FlipClock-Control)
     + [FloatingBlock](FloatingBlock-Control)
+    + [GeometryAnimation](GeometryAnimation-Control)
     + [GifImage](GifImage-Control)
     + [GoToTop](GoToTop-Control)
     + [Gravatar](Gravatar-Control)
