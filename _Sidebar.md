@@ -72,6 +72,7 @@
     + [DatePicker](DatePicker-Control)
     + [DateTimePicker](DateTimePicker-Control)
     + [Dialog](Dialog-Control)
+    + [Divider](Divider-Control)
     + [FlipClock](FlipClock-Control)
     + [FloatingBlock](FloatingBlock-Control)
     + [GifImage](GifImage-Control)
