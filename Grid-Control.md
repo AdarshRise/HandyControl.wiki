@@ -25,6 +25,7 @@ You must use **hc:Row** to use the row and **hc:Col** for column
 | Span | Gutter |
 | Offset (Gets or sets a value that determines grid columns offset ) | |
 | Layout (Gets or sets a value that determines grid columns for XS(extra small), SM(small), MD(medium), LG(large), XL(extra large) devices.) | |
+| IsFixed | |
 
 for using **Layout** (xs, sm, md, lg, xl, xxl, Auto)
 ```
