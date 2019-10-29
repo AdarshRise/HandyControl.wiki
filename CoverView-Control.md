@@ -46,6 +46,7 @@ if you want to bind your data to ItemsSource you can do it like this
 | ItemContentHeight        | Specifies the length of the opened item                      |
 | ItemContentHeightFixed   | Specifies the length of the opened item                      |
 | ItemSource               | if you want to bind your data to ItemsSource you can do it like this |
+| ShowContent | Show or Hide Content when selected items, Only Available in [Custom Version](https://github.com/ghost1372/handyControls) |
 
 ***
 
