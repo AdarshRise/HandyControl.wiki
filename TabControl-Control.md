@@ -28,6 +28,7 @@ then in your xaml
 | IsScrollable  | With this property, you can enable or disable scrollable tabs |
 | ShowOverflowButton  | show tabs in a list |
 | ShowScrollButton  | show or hide scroll button |
+| ShowContextMenu | show or hide Context Menu |
 
 ***
 
