@@ -15,6 +15,7 @@ if you want to use image inside button you should use **IconElement** Attached P
 ```
 | Available styles |
 | ---------------- |
+| ButtonDefault    |
 | ButtonPrimary    |
 | ButtonSuccess    |
 | ButtonInfo       |
