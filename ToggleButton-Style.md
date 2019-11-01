@@ -24,7 +24,7 @@ you can use **IconElement**, **StatusSwitchElement**, **IconSwitchElement** Atta
 | ToggleButtonIcon        | ToggleButtonCustom          |
 | ToggleButtonIconPrimary | ToggleButtonSwitch          |
 | ToggleButtonIconSuccess | ToggleButtonPrimary         |
-| ToggleButtonFlip |          |
+| ToggleButtonFlip | ToggleButtonDefault [Available Only in Custom Version](https://github.com/ghost1372/HandyControls) |
 
 ***
 
