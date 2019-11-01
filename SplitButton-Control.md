@@ -25,6 +25,7 @@ then in your xaml
 
 | Available Styles |
 | ------------------ |
+| SplitButtonDefault [Available Only in Custom Version](https://github.com/ghost1372/HandyControls) |
 | SplitButtonPrimary |
 | SplitButtonDanger |
 | SplitButtonWarning |
