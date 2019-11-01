@@ -15,7 +15,7 @@ if you want to use image inside button you should use **IconElement** Attached P
 ```
 | Available styles |
 | ---------------- |
-| ButtonDefault    |
+| ButtonDefault [Available Only in Custom Version](https://github.com/ghost1372/HandyControls) |
 | ButtonPrimary    |
 | ButtonSuccess    |
 | ButtonInfo       |
