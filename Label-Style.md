@@ -10,6 +10,7 @@ To use brushes, you should set Style
 ```
 | Available styles |
 | :--------------- |
+| LabelDefault [Available Only in Custom Version](https://github.com/ghost1372/HandyControls) |
 | LabelDanger |
 | LabelInfo |
 | LabelPrimary |
