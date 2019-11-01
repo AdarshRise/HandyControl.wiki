@@ -24,7 +24,7 @@ To use Brushes, you should set Style
 | ProgressButtonInfo | ToggleButtonLoadingSuccess |
 | ProgressButtonWarning    | ToggleButtonLoadingInfo |
 | ProgressButtonDanger | ToggleButtonLoadingWarning |
-|                       | ToggleButtonLoadingDanger |
+| ProgressButtonDefault [Available Only in Custom Version](https://github.com/ghost1372/HandyControls)  | ToggleButtonLoadingDanger |
 
 | **Available Properti**es |
 | ------------------------ |
