@@ -8,7 +8,8 @@ InfoElement Contains
 | Necessary | Gets or sets Displays an error message that reminds you to enter the entry |
 | Symbol | Gets or sets The sign that will be displayed for mandatory input filling |
 | ContentHeight | Gets or sets height of the box |
-| MinContentHeight | Gets or sets Content Minimum Height of the box |
+| MinContentHeight | Gets or sets Minimum Height of the Content |
+| MaxContentHeight | Gets or sets Maximum Height of the Content |
 
 ## Usage in Xaml
 First add HandyControl NameSpace
