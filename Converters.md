@@ -23,3 +23,5 @@
 | ThicknessSplitConverter |
 | CornerRadiusSplitConverter |
 | ColLayoutConverter |
+| MenuScrollingVisibilityConverter |
+| Double2GridLengthConverter |
