@@ -11,3 +11,10 @@ If your UI consists of multiple nested panels, RelativePanel is a good option to
 Gets or sets a value that indicates whether this element’s bottom edge is touching the panel’s bottom edge.    |
 | AlignLeftWith | Gets or sets a target element that this element's left edge is aligned with. |
 | AlignTopWith | Gets or sets a target element that this element's top edge is aligned with. |
+| AlignRightWith | Gets or sets a target element that this element's right edge is aligned with. |
+| AlignBottomWith | Gets or sets a target element that this element's bottom edge is aligned with. |
+| LeftOf | Gets or sets a target element that this element is positioned to the left of. |
+| Above | Gets or sets a target element that this element is positioned above. |
+| RightOf | Gets or sets a target element that this element is positioned to the right of. |
+| Below | Gets or sets a target element that this element is positioned below. |
+| AlignHorizontalCenterWithPanel | Gets or sets a value that indicates whether this element’s horizontal axis is touching the panel’s horizontal axis. |
