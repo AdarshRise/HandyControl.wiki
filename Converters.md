@@ -11,7 +11,7 @@
 | BorderClipConverter |
 | Color2ChannelAConverter |
 | Color2HexStrConverter |
-| Int2StrConverter |
+| Int2StringConverter |
 | Long2FileSizeConverter |
 |  Number2PercentageConverter |
 | Object2BooleanConverter |
