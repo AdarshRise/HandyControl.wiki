@@ -79,3 +79,7 @@ or another one
 | AlignHorizontalCenterWith | Gets or sets a target element that this element's horizontal center is aligned with. |
 | AlignVerticalCenterWithPanel | Gets or sets a value that indicates whether this element’s vertical axis is touching the panel’s horizontal axis. |
 | AlignVerticalCenterWith | Gets or sets a target element that this element's vertical center is aligned with. |
+
+
+***
+![relativepanel](https://docs.microsoft.com/en-us/uwp/api/windows.ui.xaml.controls/images/controls/relativepanelbasic.png)
