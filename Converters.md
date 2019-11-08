@@ -13,7 +13,7 @@
 | Color2HexStringConverter |
 | Int2StringConverter |
 | Long2FileSizeConverter |
-|  Number2PercentageConverter |
+| Number2PercentageConverter |
 | Object2BooleanConverter |
 | Object2VisibilityConverter |
 | RectangleCircularConverter |
