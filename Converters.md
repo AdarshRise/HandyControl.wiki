@@ -10,7 +10,7 @@
 | BorderCircularConverter |
 | BorderClipConverter |
 | Color2ChannelAConverter |
-| Color2HexStrConverter |
+| Color2HexStringConverter |
 | Int2StringConverter |
 | Long2FileSizeConverter |
 |  Number2PercentageConverter |
