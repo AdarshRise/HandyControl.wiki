@@ -18,3 +18,6 @@ Gets or sets a value that indicates whether this element’s bottom edge is touc
 | RightOf | Gets or sets a target element that this element is positioned to the right of. |
 | Below | Gets or sets a target element that this element is positioned below. |
 | AlignHorizontalCenterWithPanel | Gets or sets a value that indicates whether this element’s horizontal axis is touching the panel’s horizontal axis. |
+| AlignHorizontalCenterWith | Gets or sets a target element that this element's horizontal center is aligned with. |
+| AlignVerticalCenterWithPanel | Gets or sets a value that indicates whether this element’s vertical axis is touching the panel’s horizontal axis. |
+| AlignVerticalCenterWith | Gets or sets a target element that this element's vertical center is aligned with. |
