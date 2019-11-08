@@ -3,7 +3,7 @@
 | Converter | Description |
 | ---------- |  ---------- |
 | Boolean2BooleanReConverter | 
-| Boolean2StrConverter | 
+| Boolean2StringConverter | 
 | Boolean2VisibilityReConverter |
 | BooleanArr2VisibilityConverter |
 | BorderCircularClipConverter |
