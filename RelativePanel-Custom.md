@@ -37,94 +37,28 @@ or another sample
 or another one
 ```
 <hc:RelativePanel>
-                            <Rectangle
-            x:Name="Red"
-            Fill="{DynamicResource DangerBrush}"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.AlignHorizontalCenterWithPanel="True"
-            hc:RelativePanel.AlignVerticalCenterWithPanel="True"
-            />
-                            <Rectangle
-            x:Name="Green"
-            Fill="{DynamicResource SuccessBrush}"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.Above="Red"
-            hc:RelativePanel.AlignLeftWith="Red"
-            />
-                            <Rectangle
-            x:Name="Yellow"
-            Fill="Yellow"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.Below="Red"
-            hc:RelativePanel.AlignLeftWith="Red"
-            />
-                            <Rectangle
-            x:Name="Blue"
-            Fill="{DynamicResource PrimaryBrush}"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.LeftOf="Red"
-            hc:RelativePanel.AlignBottomWith="Red"
-            />
-                            <Rectangle
-            x:Name="Olive"
-            Fill="Olive"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.RightOf="Red"
-            hc:RelativePanel.AlignBottomWith="Red"
-            />
-                            <Rectangle
-            x:Name="Orchid"
-            Fill="Orchid"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.Above="Green"
-            hc:RelativePanel.LeftOf="Green"
-            />
-                            <Rectangle
-            x:Name="Orange"
-            Fill="{DynamicResource WarningBrush}"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.Below="Olive"
-            hc:RelativePanel.RightOf="Olive"
-            />
-                            <Rectangle
-            x:Name="Black"
-            Fill="Black"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.AlignTopWithPanel="True"
-            />
-                            <Rectangle
-            x:Name="DodgerBlue"
-            Fill="{DynamicResource InfoBrush}"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.AlignTopWithPanel="True"
-            hc:RelativePanel.AlignRightWithPanel="True"
-            />
-                            <Rectangle
-            x:Name="SeaGreen"
-            Fill="SeaGreen"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.AlignBottomWithPanel="True"
-            hc:RelativePanel.AlignLeftWithPanel="True"
-            />
-                            <Rectangle
-            x:Name="Navy"
-            Fill="Navy"
-            Width="50"
-            Height="50"
-            hc:RelativePanel.AlignBottomWithPanel="True"
-            hc:RelativePanel.AlignRightWithPanel="True"
-            />
-                        </hc:RelativePanel>
+  <Rectangle x:Name="Red" Fill="{DynamicResource DangerBrush}" Width="50" Height="50"
+    hc:RelativePanel.AlignHorizontalCenterWithPanel="True" hc:RelativePanel.AlignVerticalCenterWithPanel="True"/>
+  <Rectangle x:Name="Green" Fill="{DynamicResource SuccessBrush}" Width="50" Height="50"
+            hc:RelativePanel.Above="Red" hc:RelativePanel.AlignLeftWith="Red"/>
+  <Rectangle x:Name="Yellow" Fill="Yellow" Width="50" Height="50" hc:RelativePanel.Below="Red"
+            hc:RelativePanel.AlignLeftWith="Red"/>
+  <Rectangle x:Name="Blue" Fill="{DynamicResource PrimaryBrush}" Width="50" Height="50"
+            hc:RelativePanel.LeftOf="Red" hc:RelativePanel.AlignBottomWith="Red"/>
+  <Rectangle x:Name="Olive" Fill="Olive" Width="50" Height="50" hc:RelativePanel.RightOf="Red"
+            hc:RelativePanel.AlignBottomWith="Red"/>
+  <Rectangle x:Name="Orchid" Fill="Orchid" Width="50" Height="50" hc:RelativePanel.Above="Green"
+            hc:RelativePanel.LeftOf="Green"/>
+  <Rectangle x:Name="Orange" Fill="{DynamicResource WarningBrush}" Width="50" Height="50" hc:RelativePanel.Below="Olive"
+            hc:RelativePanel.RightOf="Olive"/>
+  <Rectangle x:Name="Black" Fill="Black" Width="50" Height="50" hc:RelativePanel.AlignTopWithPanel="True"/>
+  <Rectangle x:Name="DodgerBlue" Fill="{DynamicResource InfoBrush}" Width="50" Height="50" 
+            hc:RelativePanel.AlignTopWithPanel="True" hc:RelativePanel.AlignRightWithPanel="True"/>
+  <Rectangle x:Name="SeaGreen" Fill="SeaGreen" Width="50" Height="50" hc:RelativePanel.AlignBottomWithPanel="True"
+            hc:RelativePanel.AlignLeftWithPanel="True"/>
+  <Rectangle x:Name="Navy" Fill="Navy" Width="50" Height="50" hc:RelativePanel.AlignBottomWithPanel="True"
+            hc:RelativePanel.AlignRightWithPanel="True"/>
+ </hc:RelativePanel>
 ```
 
 | **Available Properti**es | **Description**                                              |
