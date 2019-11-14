@@ -20,6 +20,9 @@ if you want to show value, you should use **PreviewContent** like this
 | ------------------------ | ------------------------------------------------------------ |
 | Value  | slider value |
 | Maximum | maximum value |
+| PreviewContentOffset | |
+| PreviewPosition | |
+
 
 ***
 
