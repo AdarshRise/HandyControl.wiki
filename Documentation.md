@@ -272,6 +272,7 @@ HandyControl Support Attached Property for Some Controls
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RelativePanel-Custom">RelativePanel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianDateTimePicker-Custom">PersianDateTimePicker</a></td>
 </tr>
 <tr>
 </tr>
