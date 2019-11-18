@@ -1,3 +1,5 @@
+This documentation is based on the latest [Github](https://github.com/HandyOrg/HandyControl) changes Therefore, some controls or properties may not be available in lower versions
+
 ### HandyControl supports Chinese and English languages All the text of the controls and messages will change with this, use this method to change the language
 
 HandyControl supports the following languages:
@@ -270,6 +272,7 @@ HandyControl Support Attached Property for Some Controls
 </tr>
 <tr>
 <td><a href="https://github.com/ghost1372/HandyControl/wiki/RelativePanel-Custom">RelativePanel</a></td>
+<td><a href="https://github.com/ghost1372/HandyControl/wiki/PersianDateTimePicker-Custom">PersianDateTimePicker</a></td>
 </tr>
 <tr>
 </tr>
